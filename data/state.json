@@ -1,10 +1,10 @@
 {
   "sources": {
     "parivesh-committees": {
-      "lastRun": "2026-11-28T20:53:59.408Z",
+      "lastRun": "2026-11-29T21:16:48.491Z",
       "status": "ERROR",
       "error": "EAC (Central) Agenda: fetch failed (https://parivesh.nic.in/parivesh_api/proponentApplicant/getParivesh1AgendaMom?committee=CatA&workgroup=EC&type=Agenda&authority=Center)",
-      "durationMs": 5114
+      "durationMs": 5111
     },
     "ec-legacy": {
       "lastRun": "2026-11-27T21:57:09.643Z",
@@ -27,40 +27,40 @@
       "durationMs": 1
     },
     "mpcb-hearings-upcoming": {
-      "lastRun": "2026-11-29T08:42:32.735Z",
+      "lastRun": "2026-11-29T21:16:53.602Z",
       "status": "OK",
-      "lastOk": "2026-11-29T08:42:32.735Z",
+      "lastOk": "2026-11-29T21:16:53.602Z",
       "error": null,
       "note": null,
       "recordCount": 321,
       "relevantCount": 4,
-      "durationMs": 36197
+      "durationMs": 38053
     },
     "mpcb-hearings-conducted": {
-      "lastRun": "2026-11-28T20:54:47.505Z",
+      "lastRun": "2026-11-29T21:17:31.655Z",
       "status": "OK",
-      "lastOk": "2026-11-28T20:54:47.505Z",
+      "lastOk": "2026-11-29T21:17:31.655Z",
       "error": null,
       "note": null,
       "recordCount": 44,
       "relevantCount": 0,
-      "durationMs": 5372
+      "durationMs": 5619
     },
     "mpcb-cac": {
-      "lastRun": "2026-11-28T20:54:52.877Z",
+      "lastRun": "2026-11-29T21:17:37.274Z",
       "status": "OK",
-      "lastOk": "2026-11-28T20:54:52.877Z",
+      "lastOk": "2026-11-29T21:17:37.274Z",
       "error": null,
       "note": null,
       "recordCount": 20,
       "relevantCount": 0,
-      "durationMs": 1703
+      "durationMs": 2684
     },
     "cpc-parivesh": {
-      "lastRun": "2026-11-28T20:54:54.580Z",
+      "lastRun": "2026-11-29T21:17:39.958Z",
       "status": "ERROR",
       "error": "fetch failed (https://cpc.parivesh.nic.in/) – server sent an incomplete certificate chain; add its intermediate CA via the source \"caFile\" option (see README)",
-      "durationMs": 7420
+      "durationMs": 7397
     },
     "ec-minutes": {
       "lastRun": "2026-11-28T20:54:04.522Z",
@@ -69,16 +69,16 @@
       "durationMs": 7156
     },
     "parivesh-track": {
-      "lastRun": "2026-11-29T08:42:31.137Z",
+      "lastRun": "2026-11-29T21:16:47.157Z",
       "status": "ERROR",
       "error": "FP/MH/HYD/IRRIG/556376/2025: page.goto: net::ERR_CONNECTION_REFUSED at https://parivesh.nic.in/newupgrade/#/trackYourProposal\nCall log:\n  - navigating to \"https://parivesh.nic.in/newupgrade/#/trackYourProposal\", waiting until \"networkidle\"\n",
-      "durationMs": 1598
+      "durationMs": 1334
     },
     "cpcb-whats-new": {
-      "lastRun": "2026-11-28T20:55:02.000Z",
+      "lastRun": "2026-11-29T21:17:47.355Z",
       "status": "ERROR",
       "error": "fetch failed (https://cpcb.nic.in/)",
-      "durationMs": 6693
+      "durationMs": 6824
     }
   }
 }
