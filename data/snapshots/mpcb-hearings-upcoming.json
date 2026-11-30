@@ -1,6 +1,6 @@
 {
   "sourceId": "mpcb-hearings-upcoming",
-  "fetchedAt": "2026-11-29T21:16:53.602Z",
+  "fetchedAt": "2026-11-30T09:50:16.703Z",
   "records": {
     "526fa0c767ceec95": {
       "key": "526fa0c767ceec95",
@@ -16,7 +16,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.ph%70/sites/default/files/public_hearing/remark/2026-11/Advertisment_Marathi_%2526_English_26_11_2026.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2026-11/Advertisment_Marathi_%2526_English_26_11_2026.pdf"
         }
       ],
       "fields": {
@@ -78,7 +78,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.ph%70/sites/default/files/public_hearing/remark/2026-11/Englist_Ad.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2026-11/Englist_Ad.pdf"
         }
       ],
       "fields": {
@@ -111,7 +111,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.ph%70/sites/default/files/public_hearing/remark/2026-11/MSRDC_Nagpur_Chandrapur_TOI_Advertisement_05_11_2026.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2026-11/MSRDC_Nagpur_Chandrapur_TOI_Advertisement_05_11_2026.pdf"
         }
       ],
       "fields": {
@@ -144,7 +144,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.ph%70/sites/default/files/public_hearing/remark/2026-11/MSRDC_Nagpur_Navegaon_Konsari_PH_Advertisement_TOI_05_11_2026.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2026-11/MSRDC_Nagpur_Navegaon_Konsari_PH_Advertisement_TOI_05_11_2026.pdf"
         }
       ],
       "fields": {
@@ -4168,6 +4168,31 @@
         "hearingDate": "28-Oct-2021",
         "remarks": null,
         "documents": "Executive Summary/CRZ Draft Notification, Environmental Public Hearing Order"
+      },
+      "sourceId": "mpcb-hearings-upcoming",
+      "projectIds": [],
+      "discovered": false,
+      "track": "EC",
+      "stage": "Public hearing",
+      "outcome": null
+    },
+    "f26281363bb08076": {
+      "key": "f26281363bb08076",
+      "title": "Proposed 120 KLPD Grain-Based Distillery with 3.4 MW Co-gen at Plot Vardi, Jalgaon, Maharashtra by M/s Chetas Agro products Private Limited.",
+      "date": null,
+      "status": "Public hearing -",
+      "region": "Maharashtra",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "docs": [
+        {
+          "label": "Executive Summary/CRZ Draft Notification",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-11/ENGLISH_EXECUTIVE_SUMMARY_Chetas_Agro_CAPL.pdf"
+        }
+      ],
+      "fields": {
+        "hearingDate": "-",
+        "remarks": null,
+        "documents": "Executive Summary/CRZ Draft Notification"
       },
       "sourceId": "mpcb-hearings-upcoming",
       "projectIds": [],
@@ -8203,7 +8228,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2020-06/buldanadistremarks30062020.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2020-06/buldanadistremarks30062020.pdf"
         }
       ],
       "fields": {

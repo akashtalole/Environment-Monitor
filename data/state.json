@@ -27,14 +27,14 @@
       "durationMs": 1
     },
     "mpcb-hearings-upcoming": {
-      "lastRun": "2026-11-29T21:16:53.602Z",
+      "lastRun": "2026-11-30T09:50:16.703Z",
       "status": "OK",
-      "lastOk": "2026-11-29T21:16:53.602Z",
+      "lastOk": "2026-11-30T09:50:16.703Z",
       "error": null,
       "note": null,
-      "recordCount": 321,
+      "recordCount": 322,
       "relevantCount": 4,
-      "durationMs": 38053
+      "durationMs": 33412
     },
     "mpcb-hearings-conducted": {
       "lastRun": "2026-11-29T21:17:31.655Z",
@@ -69,10 +69,10 @@
       "durationMs": 7156
     },
     "parivesh-track": {
-      "lastRun": "2026-11-29T21:16:47.157Z",
+      "lastRun": "2026-11-30T09:50:15.236Z",
       "status": "ERROR",
       "error": "FP/MH/HYD/IRRIG/556376/2025: page.goto: net::ERR_CONNECTION_REFUSED at https://parivesh.nic.in/newupgrade/#/trackYourProposal\nCall log:\n  - navigating to \"https://parivesh.nic.in/newupgrade/#/trackYourProposal\", waiting until \"networkidle\"\n",
-      "durationMs": 1334
+      "durationMs": 1467
     },
     "cpcb-whats-new": {
       "lastRun": "2026-11-29T21:17:47.355Z",
