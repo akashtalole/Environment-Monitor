@@ -1,7 +1,36 @@
 {
   "sourceId": "mpcb-hearings-upcoming",
-  "fetchedAt": "2026-12-02T11:49:44.578Z",
+  "fetchedAt": "2026-12-03T16:07:39.581Z",
   "records": {
+    "c98113fcb2f15a7c": {
+      "key": "c98113fcb2f15a7c",
+      "title": "Executive summary in English and Marathi for Proposed Expansion of manufacturing plant with Sponge Iron from 90,000 TPA to 5,28,000 TPA, MS Steel Ingots / Rolled products (finished) by Project of M/s. OFB Tech Ltd. at Chandrapur.",
+      "date": "2027-01-05",
+      "status": "Public hearing 05-Jan-2027",
+      "region": "Maharashtra",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "docs": [
+        {
+          "label": "Executive Summary/CRZ Draft Notification",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-11/OFB_Tech_Executive_Summary_English_R5.pdf"
+        },
+        {
+          "label": "Remarks/Advertisement",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-12/Advertisement_English_OFB_Tech_Ltd.pdf"
+        }
+      ],
+      "fields": {
+        "hearingDate": "05-Jan-2027",
+        "remarks": "Click Here",
+        "documents": "Executive Summary/CRZ Draft Notification, Remarks/Advertisement"
+      },
+      "sourceId": "mpcb-hearings-upcoming",
+      "projectIds": [],
+      "discovered": false,
+      "track": "EC",
+      "stage": "Public hearing",
+      "outcome": null
+    },
     "526fa0c767ceec95": {
       "key": "526fa0c767ceec95",
       "title": "M/s. National Highways Authority of India, Project Implementation Unit, Nashik has submitted the proposal for 6 lane access controller Greenfield highway starting from junction with NH-60 at Adgaon (Km. 138.160) to Ahilyanagar (Km.290.000).",
@@ -4266,31 +4295,6 @@
         {
           "label": "Executive Summary/CRZ Draft Notification",
           "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-11/EX_Summary_English_Devansh.pdf"
-        }
-      ],
-      "fields": {
-        "hearingDate": "-",
-        "remarks": null,
-        "documents": "Executive Summary/CRZ Draft Notification"
-      },
-      "sourceId": "mpcb-hearings-upcoming",
-      "projectIds": [],
-      "discovered": false,
-      "track": "EC",
-      "stage": "Public hearing",
-      "outcome": null
-    },
-    "cb002ffba6cb0385": {
-      "key": "cb002ffba6cb0385",
-      "title": "Executive summary in English and Marathi for Proposed Expansion of manufacturing plant with Sponge Iron from 90,000 TPA to 5,28,000 TPA, MS Steel Ingots / Rolled products (finished) by Project of M/s. OFB Tech Ltd. at Chandrapur.",
-      "date": null,
-      "status": "Public hearing -",
-      "region": "Maharashtra",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
-      "docs": [
-        {
-          "label": "Executive Summary/CRZ Draft Notification",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-11/OFB_Tech_Executive_Summary_English_R5.pdf"
         }
       ],
       "fields": {
