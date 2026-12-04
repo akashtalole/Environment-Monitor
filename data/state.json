@@ -11,34 +11,34 @@
       "relevantCount": 0
     },
     "ec-legacy": {
-      "lastRun": "2026-12-01T03:49:54.103Z",
+      "lastRun": "2026-12-04T13:48:03.657Z",
       "status": "SKIPPED",
-      "lastOk": "2026-12-01T03:49:54.103Z",
+      "lastOk": "2026-12-04T13:48:03.657Z",
       "error": null,
       "note": "No ecLegacy ids on the watchlist",
       "recordCount": 0,
       "relevantCount": 0,
-      "durationMs": 2
+      "durationMs": 0
     },
     "fc-legacy": {
-      "lastRun": "2026-12-01T03:49:54.105Z",
+      "lastRun": "2026-12-04T13:48:03.657Z",
       "status": "SKIPPED",
-      "lastOk": "2026-12-01T03:49:54.105Z",
+      "lastOk": "2026-12-04T13:48:03.657Z",
       "error": null,
       "note": "No fcLegacy ids on the watchlist",
       "recordCount": 0,
       "relevantCount": 0,
-      "durationMs": 0
+      "durationMs": 1
     },
     "mpcb-hearings-upcoming": {
-      "lastRun": "2026-12-03T16:07:39.581Z",
+      "lastRun": "2026-12-04T13:48:03.658Z",
       "status": "OK",
-      "lastOk": "2026-12-03T16:07:39.581Z",
+      "lastOk": "2026-12-04T13:48:03.658Z",
       "error": null,
       "note": null,
-      "recordCount": 322,
+      "recordCount": 325,
       "relevantCount": 4,
-      "durationMs": 36250
+      "durationMs": 36957
     },
     "mpcb-hearings-conducted": {
       "lastRun": "2026-12-03T16:08:15.831Z",
@@ -73,11 +73,11 @@
       "durationMs": 7156
     },
     "parivesh-track": {
-      "lastRun": "2026-12-03T15:51:28.099Z",
+      "lastRun": "2026-12-04T13:32:32.463Z",
       "status": "OK",
       "error": null,
-      "durationMs": 931217,
-      "lastOk": "2026-12-03T15:51:28.099Z",
+      "durationMs": 931193,
+      "lastOk": "2026-12-04T13:32:32.463Z",
       "note": null,
       "recordCount": 0,
       "relevantCount": 0
