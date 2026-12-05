@@ -1,11 +1,11 @@
 {
   "sources": {
     "parivesh-committees": {
-      "lastRun": "2026-12-03T16:06:59.316Z",
+      "lastRun": "2026-12-05T09:19:55.409Z",
       "status": "OK",
       "error": null,
-      "durationMs": 40263,
-      "lastOk": "2026-12-03T16:06:59.316Z",
+      "durationMs": 116198,
+      "lastOk": "2026-12-05T09:19:55.409Z",
       "note": null,
       "recordCount": 31672,
       "relevantCount": 0
@@ -31,62 +31,62 @@
       "durationMs": 1
     },
     "mpcb-hearings-upcoming": {
-      "lastRun": "2026-12-04T13:48:03.658Z",
+      "lastRun": "2026-12-05T09:21:58.851Z",
       "status": "OK",
-      "lastOk": "2026-12-04T13:48:03.658Z",
+      "lastOk": "2026-12-05T09:21:58.851Z",
       "error": null,
       "note": null,
       "recordCount": 325,
       "relevantCount": 4,
-      "durationMs": 36957
+      "durationMs": 33565
     },
     "mpcb-hearings-conducted": {
-      "lastRun": "2026-12-03T16:08:15.831Z",
+      "lastRun": "2026-12-05T09:22:32.417Z",
       "status": "OK",
-      "lastOk": "2026-12-03T16:08:15.831Z",
+      "lastOk": "2026-12-05T09:22:32.417Z",
       "error": null,
       "note": null,
       "recordCount": 44,
       "relevantCount": 0,
-      "durationMs": 5882
+      "durationMs": 5762
     },
     "mpcb-cac": {
-      "lastRun": "2026-12-03T16:08:21.713Z",
+      "lastRun": "2026-12-05T09:22:38.179Z",
       "status": "OK",
-      "lastOk": "2026-12-03T16:08:21.713Z",
+      "lastOk": "2026-12-05T09:22:38.179Z",
       "error": null,
       "note": null,
       "recordCount": 20,
       "relevantCount": 0,
-      "durationMs": 2294
+      "durationMs": 1924
     },
     "cpc-parivesh": {
-      "lastRun": "2026-12-03T16:08:24.007Z",
+      "lastRun": "2026-12-05T09:22:40.104Z",
       "status": "ERROR",
       "error": "fetch failed (https://cpc.parivesh.nic.in/) – server sent an incomplete certificate chain; add its intermediate CA via the source \"caFile\" option (see README)",
-      "durationMs": 7674
+      "durationMs": 7378
     },
     "ec-minutes": {
-      "lastRun": "2026-11-28T20:54:04.522Z",
+      "lastRun": "2026-12-05T09:21:51.607Z",
       "status": "ERROR",
       "error": "fetch failed (https://environmentclearance.nic.in/report_uploaded_minutes.aspx) – server sent an incomplete certificate chain; add its intermediate CA via the source \"caFile\" option (see README)",
-      "durationMs": 7156
+      "durationMs": 7244
     },
     "parivesh-track": {
-      "lastRun": "2026-12-04T13:32:32.463Z",
-      "status": "OK",
-      "error": null,
-      "durationMs": 931193,
+      "lastRun": "2026-12-05T08:59:59.894Z",
+      "status": "ERROR",
+      "error": "Shirwata: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://parivesh.nic.in/newupgrade/#/trackYourProposal\", waiting until \"networkidle\"\n",
+      "durationMs": 1195515,
       "lastOk": "2026-12-04T13:32:32.463Z",
       "note": null,
       "recordCount": 0,
       "relevantCount": 0
     },
     "cpcb-whats-new": {
-      "lastRun": "2026-12-03T16:08:31.682Z",
+      "lastRun": "2026-12-05T09:22:47.482Z",
       "status": "ERROR",
-      "error": "fetch failed (https://cpcb.nic.in/)",
-      "durationMs": 6627
+      "error": "fetch failed (https://cpcb.nic.in/) – connect timed out",
+      "durationMs": 35573
     }
   }
 }
