@@ -31,14 +31,14 @@
       "durationMs": 1
     },
     "mpcb-hearings-upcoming": {
-      "lastRun": "2026-12-05T09:21:58.851Z",
+      "lastRun": "2026-12-05T21:34:18.370Z",
       "status": "OK",
-      "lastOk": "2026-12-05T09:21:58.851Z",
+      "lastOk": "2026-12-05T21:34:18.370Z",
       "error": null,
       "note": null,
       "recordCount": 325,
       "relevantCount": 4,
-      "durationMs": 33565
+      "durationMs": 35864
     },
     "mpcb-hearings-conducted": {
       "lastRun": "2026-12-05T09:22:32.417Z",
@@ -73,11 +73,11 @@
       "durationMs": 7244
     },
     "parivesh-track": {
-      "lastRun": "2026-12-05T08:59:59.894Z",
-      "status": "ERROR",
-      "error": "Shirwata: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://parivesh.nic.in/newupgrade/#/trackYourProposal\", waiting until \"networkidle\"\n",
-      "durationMs": 1195515,
-      "lastOk": "2026-12-04T13:32:32.463Z",
+      "lastRun": "2026-12-05T21:16:29.604Z",
+      "status": "OK",
+      "error": null,
+      "durationMs": 1068766,
+      "lastOk": "2026-12-05T21:16:29.604Z",
       "note": null,
       "recordCount": 0,
       "relevantCount": 0
