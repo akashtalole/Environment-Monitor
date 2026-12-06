@@ -1,24 +1,5 @@
 [
   {
-    "id": "69f783b3370cf692",
-    "at": "2026-12-03T16:06:59.316Z",
-    "sourceId": "parivesh-committees",
-    "sourceName": "PARIVESH – EAC / SEAC / FAC agendas & minutes",
-    "kind": "new",
-    "recordKey": "MoMCatB-Mom-48134",
-    "title": "SEAC (State) Minutes: Agenda of 802nd State Expert Appraisal Committee (SEAC-2) Meeting dated 19/10/2023",
-    "url": "http://environmentclearance.nic.in/writereaddata/FormB/agenda/3010202315504432802.pdf",
-    "proposalNo": null,
-    "status": "Minutes published",
-    "track": "EC",
-    "stage": "Appraisal (EAC/SEAC)",
-    "projectIds": [],
-    "projectNames": [],
-    "discovered": false,
-    "changes": [],
-    "initial": true
-  },
-  {
     "id": "29888270eea4a10d",
     "at": "2026-12-03T16:06:59.316Z",
     "sourceId": "parivesh-committees",
@@ -95165,6 +95146,25 @@
         "to": "2 docs"
       }
     ],
+    "initial": false
+  },
+  {
+    "id": "2bad9b37bdfaaa21",
+    "at": "2026-12-06T09:10:26.152Z",
+    "sourceId": "mpcb-hearings-conducted",
+    "sourceName": "MPCB – Conducted public hearings",
+    "kind": "new",
+    "recordKey": "648a18d24540391e",
+    "title": "Aashiyana Construction, Plot Bearing C.S.No.127 of Mahim Division, F.P. No.824, TPS IV, S.K.Bole Road, Dadar(W), Mumbai-400028",
+    "url": "https://www.mpcb.gov.in/en/public-hearing-conducted",
+    "proposalNo": null,
+    "status": "Public hearing 29-Aug-2012",
+    "track": "EC",
+    "stage": "Public hearing",
+    "projectIds": [],
+    "projectNames": [],
+    "discovered": false,
+    "changes": [],
     "initial": false
   }
 ]
