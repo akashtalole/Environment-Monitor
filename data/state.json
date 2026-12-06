@@ -31,14 +31,14 @@
       "durationMs": 1
     },
     "mpcb-hearings-upcoming": {
-      "lastRun": "2026-12-06T09:09:51.313Z",
+      "lastRun": "2026-12-06T21:33:43.583Z",
       "status": "OK",
-      "lastOk": "2026-12-06T09:09:51.313Z",
+      "lastOk": "2026-12-06T21:33:43.583Z",
       "error": null,
       "note": null,
       "recordCount": 325,
       "relevantCount": 4,
-      "durationMs": 34839
+      "durationMs": 37990
     },
     "mpcb-hearings-conducted": {
       "lastRun": "2026-12-06T09:10:26.152Z",
@@ -73,11 +73,11 @@
       "durationMs": 7244
     },
     "parivesh-track": {
-      "lastRun": "2026-12-06T08:50:39.494Z",
+      "lastRun": "2026-12-06T21:15:55.035Z",
       "status": "OK",
       "error": null,
-      "durationMs": 1086420,
-      "lastOk": "2026-12-06T08:50:39.494Z",
+      "durationMs": 1068548,
+      "lastOk": "2026-12-06T21:15:55.035Z",
       "note": null,
       "recordCount": 0,
       "relevantCount": 0
