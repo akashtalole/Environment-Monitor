@@ -1,29 +1,29 @@
 {
   "sources": {
     "parivesh-committees": {
-      "lastRun": "2026-12-06T09:08:45.914Z",
+      "lastRun": "2026-12-07T09:51:43.853Z",
       "status": "OK",
       "error": null,
-      "durationMs": 65399,
-      "lastOk": "2026-12-06T09:08:45.914Z",
-      "note": null,
-      "recordCount": 31672,
+      "durationMs": 274003,
+      "lastOk": "2026-12-07T09:51:43.853Z",
+      "note": "SEAC (State) Agenda: fetch failed (https://parivesh.nic.in/parivesh_api/proponentApplicant/getParivesh1AgendaMom?committee=CatB&workgroup=EC&type=Agenda&authority=State) – connect timed out; SEAC (State) Minutes: The operation was aborted due to timeout (https://parivesh.nic.in/parivesh_api/proponentApplicant/getParivesh1AgendaMom?committee=MoMCatB&workgroup=EC&type=Mom&authority=State)",
+      "recordCount": 5071,
       "relevantCount": 0
     },
     "ec-legacy": {
-      "lastRun": "2026-12-04T13:48:03.657Z",
+      "lastRun": "2026-12-07T09:56:17.856Z",
       "status": "SKIPPED",
-      "lastOk": "2026-12-04T13:48:03.657Z",
+      "lastOk": "2026-12-07T09:56:17.856Z",
       "error": null,
       "note": "No ecLegacy ids on the watchlist",
       "recordCount": 0,
       "relevantCount": 0,
-      "durationMs": 0
+      "durationMs": 1
     },
     "fc-legacy": {
-      "lastRun": "2026-12-04T13:48:03.657Z",
+      "lastRun": "2026-12-07T09:56:17.857Z",
       "status": "SKIPPED",
-      "lastOk": "2026-12-04T13:48:03.657Z",
+      "lastOk": "2026-12-07T09:56:17.857Z",
       "error": null,
       "note": "No fcLegacy ids on the watchlist",
       "recordCount": 0,
@@ -31,40 +31,40 @@
       "durationMs": 1
     },
     "mpcb-hearings-upcoming": {
-      "lastRun": "2026-12-06T21:33:43.583Z",
+      "lastRun": "2026-12-07T09:56:17.858Z",
       "status": "OK",
-      "lastOk": "2026-12-06T21:33:43.583Z",
+      "lastOk": "2026-12-07T09:56:17.858Z",
       "error": null,
       "note": null,
       "recordCount": 325,
       "relevantCount": 4,
-      "durationMs": 37990
+      "durationMs": 28339
     },
     "mpcb-hearings-conducted": {
-      "lastRun": "2026-12-06T09:10:26.152Z",
+      "lastRun": "2026-12-07T09:56:46.198Z",
       "status": "OK",
-      "lastOk": "2026-12-06T09:10:26.152Z",
+      "lastOk": "2026-12-07T09:56:46.198Z",
       "error": null,
       "note": null,
       "recordCount": 45,
       "relevantCount": 0,
-      "durationMs": 6127
+      "durationMs": 4638
     },
     "mpcb-cac": {
-      "lastRun": "2026-12-06T09:10:32.279Z",
+      "lastRun": "2026-12-07T09:56:50.836Z",
       "status": "OK",
-      "lastOk": "2026-12-06T09:10:32.279Z",
+      "lastOk": "2026-12-07T09:56:50.836Z",
       "error": null,
       "note": null,
       "recordCount": 20,
       "relevantCount": 0,
-      "durationMs": 2340
+      "durationMs": 1210
     },
     "cpc-parivesh": {
-      "lastRun": "2026-12-06T09:10:34.619Z",
+      "lastRun": "2026-12-07T09:56:52.046Z",
       "status": "ERROR",
       "error": "fetch failed (https://cpc.parivesh.nic.in/) – server sent an incomplete certificate chain; add its intermediate CA via the source \"caFile\" option (see README)",
-      "durationMs": 7302
+      "durationMs": 7131
     },
     "ec-minutes": {
       "lastRun": "2026-12-05T09:21:51.607Z",
@@ -73,20 +73,20 @@
       "durationMs": 7244
     },
     "parivesh-track": {
-      "lastRun": "2026-12-06T21:15:55.035Z",
-      "status": "OK",
-      "error": null,
-      "durationMs": 1068548,
+      "lastRun": "2026-12-07T09:48:41.140Z",
+      "status": "ERROR",
+      "error": "FP/MH/HYD/IRRIG/556376/2025: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://parivesh.nic.in/newupgrade/#/trackYourProposal\", waiting until \"networkidle\"\n",
+      "durationMs": 182713,
       "lastOk": "2026-12-06T21:15:55.035Z",
       "note": null,
       "recordCount": 0,
       "relevantCount": 0
     },
     "cpcb-whats-new": {
-      "lastRun": "2026-12-06T09:10:41.921Z",
+      "lastRun": "2026-12-07T09:56:59.177Z",
       "status": "ERROR",
       "error": "fetch failed (https://cpcb.nic.in/)",
-      "durationMs": 6759
+      "durationMs": 6232
     }
   }
 }
