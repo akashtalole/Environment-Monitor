@@ -1,6 +1,6 @@
 {
   "sourceId": "mpcb-hearings-upcoming",
-  "fetchedAt": "2026-12-07T09:56:17.858Z",
+  "fetchedAt": "2026-12-08T03:16:00.327Z",
   "records": {
     "c98113fcb2f15a7c": {
       "key": "c98113fcb2f15a7c",
@@ -4205,6 +4205,31 @@
       "stage": "Public hearing",
       "outcome": null
     },
+    "eed19c26d2e7f838": {
+      "key": "eed19c26d2e7f838",
+      "title": "Executive Summary w.r.t. Expansion of Sugar Factory from 7,500 TCD to 13,500 TCD & Distillery Unit from 150 KLPD to 220 KLPD by using C/B heavy Molasses/ Cane Juice/ Cane Syrup along with Power Generation from 1.9 MW to 3 MW by Jaywant Sugars Ltd.",
+      "date": null,
+      "status": "Public hearing -",
+      "region": "Maharashtra",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "docs": [
+        {
+          "label": "Executive Summary/CRZ Draft Notification",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-12/Executive_Summary_Jaywant_Sugars_Ltd_1_compressed.pdf"
+        }
+      ],
+      "fields": {
+        "hearingDate": "-",
+        "remarks": null,
+        "documents": "Executive Summary/CRZ Draft Notification"
+      },
+      "sourceId": "mpcb-hearings-upcoming",
+      "projectIds": [],
+      "discovered": false,
+      "track": "EC",
+      "stage": "Public hearing",
+      "outcome": null
+    },
     "dd8165d1b1c67657": {
       "key": "dd8165d1b1c67657",
       "title": "Proposed Minerals Beneficiation Project At: Navegaon Khurd, Tehsil Tiroda, District Gondia, Proposed by M/s. Devansh Industries",
@@ -5206,7 +5231,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2025-05/eng_adv.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2025-05/eng_adv.pdf"
         }
       ],
       "fields": {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:57:05.632Z",
+  "generatedAt": "2026-12-08T03:16:35.298Z",
   "tracks": {
     "EC": [
       "ToR applied",
@@ -411,12 +411,12 @@
       "url": "https://parivesh.nic.in/newupgrade/#/trackYourProposal",
       "connector": "parivesh-track",
       "refreshHours": 12,
-      "health": "ERROR",
-      "lastRun": "2026-12-07T09:48:41.140Z",
-      "status": "ERROR",
-      "error": "FP/MH/HYD/IRRIG/556376/2025: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://parivesh.nic.in/newupgrade/#/trackYourProposal\", waiting until \"networkidle\"\n",
-      "durationMs": 182713,
-      "lastOk": "2026-12-06T21:15:55.035Z",
+      "health": "OK",
+      "lastRun": "2026-12-08T02:57:49.448Z",
+      "status": "OK",
+      "error": null,
+      "durationMs": 1090879,
+      "lastOk": "2026-12-08T02:57:49.448Z",
       "note": null,
       "recordCount": 0,
       "relevantCount": 0
@@ -488,14 +488,14 @@
       "connector": "mpcb",
       "refreshHours": 12,
       "health": "OK",
-      "lastRun": "2026-12-07T09:56:17.858Z",
+      "lastRun": "2026-12-08T03:16:00.327Z",
       "status": "OK",
-      "lastOk": "2026-12-07T09:56:17.858Z",
+      "lastOk": "2026-12-08T03:16:00.327Z",
       "error": null,
       "note": null,
-      "recordCount": 325,
+      "recordCount": 326,
       "relevantCount": 4,
-      "durationMs": 28339
+      "durationMs": 34692
     },
     {
       "id": "mpcb-hearings-conducted",
@@ -555,6 +555,50 @@
     }
   ],
   "events": [
+    {
+      "id": "633b8ca6236dd0e2",
+      "at": "2026-12-08T03:16:00.327Z",
+      "sourceId": "mpcb-hearings-upcoming",
+      "sourceName": "MPCB – Upcoming public hearings",
+      "kind": "changed",
+      "recordKey": "3a257e0f774cfa11",
+      "title": "PROPOSED GREENFIELD PROJECT OF STANDALONE GRINDING UNIT WITH CEMENT PRODUCTION CAPACITY OF 6 MMTPA (2 X 3 MMTPA) Located at VILLAGE‐ BORNAR, TALUKA & DISTRICT‐JALGAON, MAHARASHTRA‐ 425116. Proposed by M/s. AMBUJA CONCRETE NORTH PRIVATE LIMITED ADANI CORPORATE HOUSE, SHANTIGRAM, KHODIYAR, SG HIGHWAY, AHMEDABAD ‐ 382421 (GUJARAT)",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "proposalNo": null,
+      "status": "Public hearing -",
+      "track": "EC",
+      "stage": "Public hearing",
+      "projectIds": [],
+      "projectNames": [],
+      "discovered": false,
+      "changes": [
+        {
+          "field": "docs",
+          "from": "2 docs",
+          "to": "2 docs"
+        }
+      ],
+      "initial": false
+    },
+    {
+      "id": "6db0252ae6fea70f",
+      "at": "2026-12-08T03:16:00.327Z",
+      "sourceId": "mpcb-hearings-upcoming",
+      "sourceName": "MPCB – Upcoming public hearings",
+      "kind": "new",
+      "recordKey": "eed19c26d2e7f838",
+      "title": "Executive Summary w.r.t. Expansion of Sugar Factory from 7,500 TCD to 13,500 TCD & Distillery Unit from 150 KLPD to 220 KLPD by using C/B heavy Molasses/ Cane Juice/ Cane Syrup along with Power Generation from 1.9 MW to 3 MW by Jaywant Sugars Ltd.",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "proposalNo": null,
+      "status": "Public hearing -",
+      "track": "EC",
+      "stage": "Public hearing",
+      "projectIds": [],
+      "projectNames": [],
+      "discovered": false,
+      "changes": [],
+      "initial": false
+    },
     {
       "id": "9a6b397ff529d3f7",
       "at": "2026-12-07T09:56:17.858Z",
@@ -5062,7 +5106,7 @@
       "stage": "Public hearing",
       "outcome": null,
       "sourceName": "MPCB – Upcoming public hearings",
-      "past": false
+      "past": true
     },
     {
       "key": "6787dddabb756bc5",
@@ -5092,7 +5136,7 @@
       "stage": "Public hearing",
       "outcome": null,
       "sourceName": "MPCB – Upcoming public hearings",
-      "past": false
+      "past": true
     },
     {
       "key": "91dce6fb3728f195",
@@ -5201,6 +5245,28 @@
       "outcome": null,
       "sourceName": "MPCB – Upcoming public hearings",
       "past": false
+    },
+    {
+      "key": "eed19c26d2e7f838",
+      "title": "Executive Summary w.r.t. Expansion of Sugar Factory from 7,500 TCD to 13,500 TCD & Distillery Unit from 150 KLPD to 220 KLPD by using C/B heavy Molasses/ Cane Juice/ Cane Syrup along with Power Generation from 1.9 MW to 3 MW by Jaywant Sugars Ltd.",
+      "date": null,
+      "status": "Public hearing -",
+      "region": "Maharashtra",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "docs": [
+        {
+          "label": "Executive Summary/CRZ Draft Notification",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-12/Executive_Summary_Jaywant_Sugars_Ltd_1_compressed.pdf"
+        }
+      ],
+      "sourceId": "mpcb-hearings-upcoming",
+      "projectIds": [],
+      "discovered": false,
+      "track": "EC",
+      "stage": "Public hearing",
+      "outcome": null,
+      "sourceName": "MPCB – Upcoming public hearings",
+      "past": null
     },
     {
       "key": "dd8165d1b1c67657",
@@ -6086,7 +6152,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2025-05/eng_adv.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2025-05/eng_adv.pdf"
         }
       ],
       "sourceId": "mpcb-hearings-upcoming",
