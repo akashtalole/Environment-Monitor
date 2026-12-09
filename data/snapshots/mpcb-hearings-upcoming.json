@@ -1,6 +1,6 @@
 {
   "sourceId": "mpcb-hearings-upcoming",
-  "fetchedAt": "2026-12-08T03:16:00.327Z",
+  "fetchedAt": "2026-12-09T00:25:37.358Z",
   "records": {
     "c98113fcb2f15a7c": {
       "key": "c98113fcb2f15a7c",
@@ -44,6 +44,10 @@
           "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-11/EXECUTIVE_SUMMARY_SA_Road_m_%281%29.pdf"
         },
         {
+          "label": "Environmental Public Hearing Order",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2026-12/Girna_River_Basin_Project_NHAI_Office_Order.pdf"
+        },
+        {
           "label": "Remarks/Advertisement",
           "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-11/Advertisment_Marathi_%2526_English_26_11_2026.pdf"
         }
@@ -51,7 +55,7 @@
       "fields": {
         "hearingDate": "29-Dec-2026",
         "remarks": "Click Here",
-        "documents": "Executive Summary/CRZ Draft Notification, Remarks/Advertisement"
+        "documents": "Executive Summary/CRZ Draft Notification, Environmental Public Hearing Order, Remarks/Advertisement"
       },
       "sourceId": "mpcb-hearings-upcoming",
       "projectIds": [],
@@ -103,7 +107,7 @@
         },
         {
           "label": "Environmental Public Hearing Order",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2026-11/2.Girna%20Approved%20Letter%20HOD%20JD%20WATER.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2026-12/Girna_River_Basin_Project_Office_Order.pdf"
         },
         {
           "label": "Remarks/Advertisement",
@@ -600,7 +604,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-09/SMPL_7.90HA_The_Hitavada_English_Advertisement_03_09_2026_0.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2026-09/SMPL_7.90HA_The_Hitavada_English_Advertisement_03_09_2026_0.pdf"
         }
       ],
       "fields": {
@@ -633,7 +637,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-09/SMPL5.45HA_TOI_English_Advertisement_03_09_2026.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2026-09/SMPL5.45HA_TOI_English_Advertisement_03_09_2026.pdf"
         }
       ],
       "fields": {
@@ -666,7 +670,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-11/Bhairavnath_Forwarding_Letter_0.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2026-11/Bhairavnath_Forwarding_Letter_0.pdf"
         }
       ],
       "fields": {
@@ -699,7 +703,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-11/OFB_Forwarding_Letter.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2026-11/OFB_Forwarding_Letter.pdf"
         }
       ],
       "fields": {
@@ -714,9 +718,9 @@
       "stage": "Public hearing",
       "outcome": null
     },
-    "50cd34deb27ea942": {
-      "key": "50cd34deb27ea942",
-      "title": "MALSHEJ GHAT BHORANDE PUMPED STORAGE PROJECT (1500 MW) Tehsil Junnar & Murbad, District Pune & Thane, Maharashtra, proposed by M/s. M/s Adani Renewable Energy Fifty Two Limited Ahmedabad, Gujarat.",
+    "a32a572456c5e32f": {
+      "key": "a32a572456c5e32f",
+      "title": "MALSHEJ GHAT BHORANDE PUMPED STORAGE PROJECT (1500 MW) Tehsil Junnar & Murbad, District Pune & Thane, Maharashtra, proposed by M/s. M/s Adani Renewable Energy Fifty Two Limited Ahmedabad, Gujarat. (Kalyan III)",
       "date": "2026-08-21",
       "status": "Public hearing 21-Aug-2026",
       "region": "Maharashtra",
@@ -729,6 +733,37 @@
         {
           "label": "Environmental Public Hearing Order",
           "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2026-07/Adani_Renewable_Office_Order.pdf"
+        }
+      ],
+      "fields": {
+        "hearingDate": "21-Aug-2026",
+        "remarks": null,
+        "documents": "Executive Summary/CRZ Draft Notification, Environmental Public Hearing Order"
+      },
+      "sourceId": "mpcb-hearings-upcoming",
+      "projectIds": [
+        "malshej-ghat-bhorande-psp"
+      ],
+      "discovered": false,
+      "track": "EC",
+      "stage": "Public hearing",
+      "outcome": null
+    },
+    "5805899552901bcf": {
+      "key": "5805899552901bcf",
+      "title": "Proposed Project of Malshej Ghat Bhorande Pumped Storage Project (1500 MW) Tehsil Junnar & Murbad, District Pune & Thane, Maharashtra. Proposed by M/s Adani Renewable Energy Fifty-Two Limited, Ahmedabad, Gujarat. (Pune II)",
+      "date": "2026-08-21",
+      "status": "Public hearing 21-Aug-2026",
+      "region": "Maharashtra",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "docs": [
+        {
+          "label": "Executive Summary/CRZ Draft Notification",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-06/MGB_PSP_Draft_EIA_Executive_Summary.pdf"
+        },
+        {
+          "label": "Environmental Public Hearing Order",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2026-12/Adani%20Renewables%20Office%20Order.pdf"
         }
       ],
       "fields": {
@@ -792,7 +827,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-05/Advertise_Sakal_%2526_The_Indian_Express.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2026-05/Advertise_Sakal_%2526_The_Indian_Express.pdf"
         }
       ],
       "fields": {
@@ -825,7 +860,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-07/Dnyanlaxmi_Developers_Forwarding_Letter_Signed_Copy.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2026-07/Dnyanlaxmi_Developers_Forwarding_Letter_Signed_Copy.pdf"
         }
       ],
       "fields": {
@@ -4704,33 +4739,6 @@
       },
       "sourceId": "mpcb-hearings-upcoming",
       "projectIds": [],
-      "discovered": false,
-      "track": "EC",
-      "stage": "Public hearing",
-      "outcome": null
-    },
-    "dd377233f3c3ec5c": {
-      "key": "dd377233f3c3ec5c",
-      "title": "ENVIRONMENTAL IMPACT ASSESSMENT (EIA) MALSHEJ GHAT BHORANDE PUMPED STORAGE PROJECT (1500 MW) Tehsil Junnar & Murbad, District Pune & Thane, Maharashtra (Sector 1(c); Cat “A”).",
-      "date": null,
-      "status": "Public hearing -",
-      "region": "Maharashtra",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
-      "docs": [
-        {
-          "label": "Executive Summary/CRZ Draft Notification",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-06/MGB_PSP_Draft_EIA_Executive_Summary.pdf"
-        }
-      ],
-      "fields": {
-        "hearingDate": "-",
-        "remarks": null,
-        "documents": "Executive Summary/CRZ Draft Notification"
-      },
-      "sourceId": "mpcb-hearings-upcoming",
-      "projectIds": [
-        "malshej-ghat-bhorande-psp"
-      ],
       "discovered": false,
       "track": "EC",
       "stage": "Public hearing",

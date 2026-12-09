@@ -1,13 +1,13 @@
 {
   "sources": {
     "parivesh-committees": {
-      "lastRun": "2026-12-07T09:51:43.853Z",
+      "lastRun": "2026-12-09T00:24:30.383Z",
       "status": "OK",
       "error": null,
-      "durationMs": 274003,
-      "lastOk": "2026-12-07T09:51:43.853Z",
-      "note": "SEAC (State) Agenda: fetch failed (https://parivesh.nic.in/parivesh_api/proponentApplicant/getParivesh1AgendaMom?committee=CatB&workgroup=EC&type=Agenda&authority=State) – connect timed out; SEAC (State) Minutes: The operation was aborted due to timeout (https://parivesh.nic.in/parivesh_api/proponentApplicant/getParivesh1AgendaMom?committee=MoMCatB&workgroup=EC&type=Mom&authority=State)",
-      "recordCount": 5071,
+      "durationMs": 66974,
+      "lastOk": "2026-12-09T00:24:30.383Z",
+      "note": null,
+      "recordCount": 31681,
       "relevantCount": 0
     },
     "ec-legacy": {
@@ -31,40 +31,40 @@
       "durationMs": 1
     },
     "mpcb-hearings-upcoming": {
-      "lastRun": "2026-12-08T03:16:00.327Z",
+      "lastRun": "2026-12-09T00:25:37.358Z",
       "status": "OK",
-      "lastOk": "2026-12-08T03:16:00.327Z",
+      "lastOk": "2026-12-09T00:25:37.358Z",
       "error": null,
       "note": null,
       "recordCount": 326,
       "relevantCount": 4,
-      "durationMs": 34692
+      "durationMs": 31628
     },
     "mpcb-hearings-conducted": {
-      "lastRun": "2026-12-07T09:56:46.198Z",
+      "lastRun": "2026-12-09T00:26:08.986Z",
       "status": "OK",
-      "lastOk": "2026-12-07T09:56:46.198Z",
+      "lastOk": "2026-12-09T00:26:08.986Z",
       "error": null,
       "note": null,
       "recordCount": 45,
       "relevantCount": 0,
-      "durationMs": 4638
+      "durationMs": 4841
     },
     "mpcb-cac": {
-      "lastRun": "2026-12-07T09:56:50.836Z",
+      "lastRun": "2026-12-09T00:26:13.828Z",
       "status": "OK",
-      "lastOk": "2026-12-07T09:56:50.836Z",
+      "lastOk": "2026-12-09T00:26:13.828Z",
       "error": null,
       "note": null,
       "recordCount": 20,
       "relevantCount": 0,
-      "durationMs": 1210
+      "durationMs": 1784
     },
     "cpc-parivesh": {
-      "lastRun": "2026-12-07T09:56:52.046Z",
+      "lastRun": "2026-12-09T00:26:15.612Z",
       "status": "ERROR",
       "error": "fetch failed (https://cpc.parivesh.nic.in/) – server sent an incomplete certificate chain; add its intermediate CA via the source \"caFile\" option (see README)",
-      "durationMs": 7131
+      "durationMs": 7495
     },
     "ec-minutes": {
       "lastRun": "2026-12-05T09:21:51.607Z",
@@ -73,20 +73,20 @@
       "durationMs": 7244
     },
     "parivesh-track": {
-      "lastRun": "2026-12-08T02:57:49.448Z",
+      "lastRun": "2026-12-09T00:05:03.051Z",
       "status": "OK",
       "error": null,
-      "durationMs": 1090879,
-      "lastOk": "2026-12-08T02:57:49.448Z",
+      "durationMs": 1167332,
+      "lastOk": "2026-12-09T00:05:03.051Z",
       "note": null,
       "recordCount": 0,
       "relevantCount": 0
     },
     "cpcb-whats-new": {
-      "lastRun": "2026-12-07T09:56:59.177Z",
+      "lastRun": "2026-12-09T00:26:23.107Z",
       "status": "ERROR",
       "error": "fetch failed (https://cpcb.nic.in/)",
-      "durationMs": 6232
+      "durationMs": 6199
     }
   }
 }
