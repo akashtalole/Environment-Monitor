@@ -1,6 +1,6 @@
 {
   "sourceId": "parivesh-committees",
-  "fetchedAt": "2026-12-09T00:24:30.383Z",
+  "fetchedAt": "2026-12-10T04:24:54.851Z",
   "records": {
     "CatA-Agenda-13": {
       "key": "CatA-Agenda-13",
@@ -35770,6 +35770,31 @@
         "sector": "Coal Mining"
       },
       "text": "meeting_id: 13682 | subject: IA/CMIN/13682/01/12/2026 | Project_Sector: Coal Mining | from_date: 2026-12-01T00:00:00 | to_date: 2026-12-01T00:00:00 | Agenda_URL: http://environmentclearance.nic.in/writereaddata/Form-1A/Agenda/_18112026UHVS2NG2.pdf",
+      "sourceId": "parivesh-committees",
+      "projectIds": [],
+      "discovered": false,
+      "track": "EC",
+      "stage": "Appraisal (EAC/SEAC)",
+      "outcome": null
+    },
+    "CatA-Agenda-13684": {
+      "key": "CatA-Agenda-13684",
+      "title": "EAC (Central) Agenda: IA/MIN/13684/09/12/2026",
+      "date": "2026-12-09",
+      "status": "Agenda published",
+      "url": "http://environmentclearance.nic.in/writereaddata/Form-1A/Agenda/_09122026SXSC8BS7.pdf",
+      "docs": [
+        {
+          "label": "Agenda",
+          "url": "http://environmentclearance.nic.in/writereaddata/Form-1A/Agenda/_09122026SXSC8BS7.pdf"
+        }
+      ],
+      "region": null,
+      "fields": {
+        "committee": "EAC (Central) Agenda",
+        "sector": "Non-Coal Mining"
+      },
+      "text": "meeting_id: 13684 | subject: IA/MIN/13684/09/12/2026 | Project_Sector: Non-Coal Mining | from_date: 2026-12-09T00:00:00 | to_date: 2026-12-10T00:00:00 | Agenda_URL: http://environmentclearance.nic.in/writereaddata/Form-1A/Agenda/_09122026SXSC8BS7.pdf",
       "sourceId": "parivesh-committees",
       "projectIds": [],
       "discovered": false,
@@ -403627,6 +403652,31 @@
       "stage": "Appraisal (EAC/SEAC)",
       "outcome": null
     },
+    "CatB-Agenda-53265": {
+      "key": "CatB-Agenda-53265",
+      "title": "SEAC (State) Agenda: 1106th SEIAA Meeting",
+      "date": "2026-12-04",
+      "status": "Agenda published",
+      "url": "http://environmentclearance.nic.in/writereaddata/FormB/Agenda/09122026613146411106thSEIAAAgenda.pdf",
+      "docs": [
+        {
+          "label": "Agenda",
+          "url": "http://environmentclearance.nic.in/writereaddata/FormB/Agenda/09122026613146411106thSEIAAAgenda.pdf"
+        }
+      ],
+      "region": "Tamil Nadu",
+      "fields": {
+        "committee": "SEAC (State) Agenda",
+        "sector": null
+      },
+      "text": "meeting_id: 53265 | SEIAA_SEAC: SEIAA | subject: 1106th SEIAA Meeting | state_name: Tamil Nadu | from_date: 2026-12-04T00:00:00 | to_date: 2026-12-04T00:00:00 | Agenda_URL: http://environmentclearance.nic.in/writereaddata/FormB/Agenda/09122026613146411106thSEIAAAgenda.pdf",
+      "sourceId": "parivesh-committees",
+      "projectIds": [],
+      "discovered": false,
+      "track": "EC",
+      "stage": "Appraisal (EAC/SEAC)",
+      "outcome": null
+    },
     "MoMCatB-Mom-37790": {
       "key": "MoMCatB-Mom-37790",
       "title": "SEAC (State) Minutes: 42nd Meeting",
@@ -736120,6 +736170,31 @@
         "sector": null
       },
       "text": "meeting_id: 53253 | SEIAA_SEAC: SEIAA | subject: 9th Meeting of SEIAA(Reconstituted on 31.08.2026) | state_name: West Bengal | from_date: 2026-11-30T00:00:00 | to_date: 2026-11-30T00:00:00 | Agenda_URL: http://environmentclearance.nic.in/writereaddata/FormB/agenda/26112026248679189thSEIAAAgendaParivesh1.pdf | MoM_URL: http://environmentclearance.nic.in/writereaddata/FormB/agenda/02122026797305549thSEIAAMinutesParivesh1.pdf",
+      "sourceId": "parivesh-committees",
+      "projectIds": [],
+      "discovered": false,
+      "track": "EC",
+      "stage": "Appraisal (EAC/SEAC)",
+      "outcome": null
+    },
+    "MoMCatB-Mom-53265": {
+      "key": "MoMCatB-Mom-53265",
+      "title": "SEAC (State) Minutes: 1106th SEIAA Meeting",
+      "date": "2026-12-04",
+      "status": "Minutes published",
+      "url": "http://environmentclearance.nic.in/writereaddata/FormB/agenda/09122026613146411106thSEIAAAgenda.pdf",
+      "docs": [
+        {
+          "label": "Minutes",
+          "url": "http://environmentclearance.nic.in/writereaddata/FormB/agenda/09122026613146411106thSEIAAAgenda.pdf"
+        }
+      ],
+      "region": "Tamil Nadu",
+      "fields": {
+        "committee": "SEAC (State) Minutes",
+        "sector": null
+      },
+      "text": "meeting_id: 53265 | SEIAA_SEAC: SEIAA | subject: 1106th SEIAA Meeting | state_name: Tamil Nadu | from_date: 2026-12-04T00:00:00 | to_date: 2026-12-04T00:00:00 | Agenda_URL: http://environmentclearance.nic.in/writereaddata/FormB/agenda/09122026613146411106thSEIAAAgenda.pdf | MoM_URL: http://environmentclearance.nic.in/writereaddata/FormB/agenda/09122026276374791106thSEIAAMoMSigned.pdf",
       "sourceId": "parivesh-committees",
       "projectIds": [],
       "discovered": false,
