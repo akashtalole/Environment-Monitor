@@ -1,6 +1,6 @@
 {
   "sourceId": "mpcb-hearings-upcoming",
-  "fetchedAt": "2026-12-10T04:25:57.827Z",
+  "fetchedAt": "2026-12-11T06:54:38.192Z",
   "records": {
     "c98113fcb2f15a7c": {
       "key": "c98113fcb2f15a7c",
@@ -15,6 +15,10 @@
           "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-11/OFB_Tech_Executive_Summary_English_R5.pdf"
         },
         {
+          "label": "Environmental Public Hearing Order",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2026-12/Office_Order_OFB.pdf"
+        },
+        {
           "label": "Remarks/Advertisement",
           "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-12/Advertisement_English_OFB_Tech_Ltd.pdf"
         }
@@ -22,7 +26,32 @@
       "fields": {
         "hearingDate": "05-Jan-2027",
         "remarks": "Click Here",
-        "documents": "Executive Summary/CRZ Draft Notification, Remarks/Advertisement"
+        "documents": "Executive Summary/CRZ Draft Notification, Environmental Public Hearing Order, Remarks/Advertisement"
+      },
+      "sourceId": "mpcb-hearings-upcoming",
+      "projectIds": [],
+      "discovered": false,
+      "track": "EC",
+      "stage": "Public hearing",
+      "outcome": null
+    },
+    "8a0e495835f71cef": {
+      "key": "8a0e495835f71cef",
+      "title": "Proposed Road project connecting Kolhapur and Sindhudurg districts, passing through Bhudargad and Kudal Talukas, (Missing Link of SH-179). Proposed by The Executive Engineer, Public Works Department, Kankavli, Sindhudurg.",
+      "date": "2027-01-04",
+      "status": "Public hearing 04-Jan-2027",
+      "region": "Maharashtra",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "docs": [
+        {
+          "label": "Environmental Public Hearing Order",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2026-12/O_O_MissingLink_PWD.pdf"
+        }
+      ],
+      "fields": {
+        "hearingDate": "04-Jan-2027",
+        "remarks": null,
+        "documents": "Environmental Public Hearing Order"
       },
       "sourceId": "mpcb-hearings-upcoming",
       "projectIds": [],
@@ -4228,6 +4257,26 @@
         "hearingDate": "28-Oct-2021",
         "remarks": null,
         "documents": "Executive Summary/CRZ Draft Notification, Environmental Public Hearing Order"
+      },
+      "sourceId": "mpcb-hearings-upcoming",
+      "projectIds": [],
+      "discovered": false,
+      "track": "EC",
+      "stage": "Public hearing",
+      "outcome": null
+    },
+    "891c16398e76ea52": {
+      "key": "891c16398e76ea52",
+      "title": "Proposed stone quarry over gut nos-29/1/A, 29/1B at Mauza Kavadasi Barad Tq-.Bhiwapur, Dist-Nagpur over 4.04 Ha. proposed by Mr.Abhilekh Agrawal and his partners.",
+      "date": null,
+      "status": "Public hearing -",
+      "region": "Maharashtra",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "docs": [],
+      "fields": {
+        "hearingDate": "-",
+        "remarks": null,
+        "documents": ""
       },
       "sourceId": "mpcb-hearings-upcoming",
       "projectIds": [],

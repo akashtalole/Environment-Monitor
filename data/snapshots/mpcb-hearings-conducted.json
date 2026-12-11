@@ -1,6 +1,6 @@
 {
   "sourceId": "mpcb-hearings-conducted",
-  "fetchedAt": "2026-12-10T04:26:30.753Z",
+  "fetchedAt": "2026-12-11T06:55:10.575Z",
   "records": {
     "8fcb3759374d1be2": {
       "key": "8fcb3759374d1be2",
@@ -21,6 +21,35 @@
       ],
       "fields": {
         "hearingDate": "29-Dec-2012",
+        "remarks": null,
+        "documents": "Executive Summary/CRZ Draft Notification, Environmental public hearing order"
+      },
+      "sourceId": "mpcb-hearings-conducted",
+      "projectIds": [],
+      "discovered": false,
+      "track": "EC",
+      "stage": "Public hearing",
+      "outcome": null
+    },
+    "6970e21357d992f0": {
+      "key": "6970e21357d992f0",
+      "title": "Axis Realty",
+      "date": "2012-12-11",
+      "status": "Public hearing 11-Dec-2012",
+      "region": "Maharashtra",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-conducted",
+      "docs": [
+        {
+          "label": "Executive Summary/CRZ Draft Notification",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2019-07/EXe.Summeryaxis.pdf"
+        },
+        {
+          "label": "Environmental public hearing order",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2019-07/axisOO.pdf"
+        }
+      ],
+      "fields": {
+        "hearingDate": "11-Dec-2012",
         "remarks": null,
         "documents": "Executive Summary/CRZ Draft Notification, Environmental public hearing order"
       },
@@ -75,35 +104,6 @@
         {
           "label": "Environmental public hearing order",
           "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2019-07/richaOO.pdf"
-        }
-      ],
-      "fields": {
-        "hearingDate": "11-Dec-2012",
-        "remarks": null,
-        "documents": "Executive Summary/CRZ Draft Notification, Environmental public hearing order"
-      },
-      "sourceId": "mpcb-hearings-conducted",
-      "projectIds": [],
-      "discovered": false,
-      "track": "EC",
-      "stage": "Public hearing",
-      "outcome": null
-    },
-    "6970e21357d992f0": {
-      "key": "6970e21357d992f0",
-      "title": "Axis Realty",
-      "date": "2012-12-11",
-      "status": "Public hearing 11-Dec-2012",
-      "region": "Maharashtra",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-conducted",
-      "docs": [
-        {
-          "label": "Executive Summary/CRZ Draft Notification",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2019-07/EXe.Summeryaxis.pdf"
-        },
-        {
-          "label": "Environmental public hearing order",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2019-07/axisOO.pdf"
         }
       ],
       "fields": {
@@ -405,35 +405,6 @@
       "stage": "Public hearing",
       "outcome": null
     },
-    "711872cf58e0b670": {
-      "key": "711872cf58e0b670",
-      "title": "Maharashtra State Mining Corporation Ltd., for thier Marki-Zari-Jamani-Adkoli opencast coal at Tal--Zari Jamni, Dist-Yavatmal",
-      "date": "2012-10-10",
-      "status": "Public hearing 10-Oct-2012",
-      "region": "Maharashtra",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-conducted",
-      "docs": [
-        {
-          "label": "Executive Summary/CRZ Draft Notification",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2019-07/Marki_Ex.pdf"
-        },
-        {
-          "label": "Environmental public hearing order",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2019-07/E-117.pdf"
-        }
-      ],
-      "fields": {
-        "hearingDate": "10-Oct-2012",
-        "remarks": null,
-        "documents": "Executive Summary/CRZ Draft Notification, Environmental public hearing order"
-      },
-      "sourceId": "mpcb-hearings-conducted",
-      "projectIds": [],
-      "discovered": false,
-      "track": "EC",
-      "stage": "Public hearing",
-      "outcome": null
-    },
     "a08eb089b60d3aae": {
       "key": "a08eb089b60d3aae",
       "title": "Western Coal Field Ltd., Wani North (Junad opencast coal mining project Expansion Project) at Tal-Wani, Dist-Yavatmal",
@@ -449,6 +420,35 @@
         {
           "label": "Environmental public hearing order",
           "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2019-07/E-116.pdf"
+        }
+      ],
+      "fields": {
+        "hearingDate": "10-Oct-2012",
+        "remarks": null,
+        "documents": "Executive Summary/CRZ Draft Notification, Environmental public hearing order"
+      },
+      "sourceId": "mpcb-hearings-conducted",
+      "projectIds": [],
+      "discovered": false,
+      "track": "EC",
+      "stage": "Public hearing",
+      "outcome": null
+    },
+    "711872cf58e0b670": {
+      "key": "711872cf58e0b670",
+      "title": "Maharashtra State Mining Corporation Ltd., for thier Marki-Zari-Jamani-Adkoli opencast coal at Tal--Zari Jamni, Dist-Yavatmal",
+      "date": "2012-10-10",
+      "status": "Public hearing 10-Oct-2012",
+      "region": "Maharashtra",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-conducted",
+      "docs": [
+        {
+          "label": "Executive Summary/CRZ Draft Notification",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2019-07/Marki_Ex.pdf"
+        },
+        {
+          "label": "Environmental public hearing order",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2019-07/E-117.pdf"
         }
       ],
       "fields": {
@@ -626,7 +626,7 @@
         },
         {
           "label": "MOM",
-          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/mom/2019-07/kalpvruksha.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/mom/2019-07/kalpvruksha.pdf"
         }
       ],
       "fields": {

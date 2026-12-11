@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T04:26:52.392Z",
+  "generatedAt": "2026-12-11T06:55:34.610Z",
   "tracks": {
     "EC": [
       "ToR applied",
@@ -416,11 +416,11 @@
       "connector": "parivesh-track",
       "refreshHours": 12,
       "health": "OK",
-      "lastRun": "2026-12-10T04:07:23.406Z",
+      "lastRun": "2026-12-11T06:35:00.522Z",
       "status": "OK",
       "error": null,
-      "durationMs": 1051445,
-      "lastOk": "2026-12-10T04:07:23.406Z",
+      "durationMs": 1111656,
+      "lastOk": "2026-12-11T06:35:00.522Z",
       "note": null,
       "recordCount": 0,
       "relevantCount": 0
@@ -432,11 +432,11 @@
       "connector": "parivesh-committees",
       "refreshHours": 24,
       "health": "OK",
-      "lastRun": "2026-12-10T04:24:54.851Z",
+      "lastRun": "2026-12-11T06:53:32.178Z",
       "status": "OK",
       "error": null,
-      "durationMs": 62974,
-      "lastOk": "2026-12-10T04:24:54.851Z",
+      "durationMs": 66014,
+      "lastOk": "2026-12-11T06:53:32.178Z",
       "note": null,
       "recordCount": 31684,
       "relevantCount": 0
@@ -492,14 +492,14 @@
       "connector": "mpcb",
       "refreshHours": 12,
       "health": "OK",
-      "lastRun": "2026-12-10T04:25:57.827Z",
+      "lastRun": "2026-12-11T06:54:38.192Z",
       "status": "OK",
-      "lastOk": "2026-12-10T04:25:57.827Z",
+      "lastOk": "2026-12-11T06:54:38.192Z",
       "error": null,
       "note": null,
-      "recordCount": 326,
+      "recordCount": 328,
       "relevantCount": 4,
-      "durationMs": 32925
+      "durationMs": 32383
     },
     {
       "id": "mpcb-hearings-conducted",
@@ -508,14 +508,14 @@
       "connector": "mpcb",
       "refreshHours": 24,
       "health": "OK",
-      "lastRun": "2026-12-10T04:26:30.753Z",
+      "lastRun": "2026-12-11T06:55:10.575Z",
       "status": "OK",
-      "lastOk": "2026-12-10T04:26:30.753Z",
+      "lastOk": "2026-12-11T06:55:10.575Z",
       "error": null,
       "note": null,
       "recordCount": 44,
       "relevantCount": 0,
-      "durationMs": 5093
+      "durationMs": 6405
     },
     {
       "id": "mpcb-cac",
@@ -524,14 +524,14 @@
       "connector": "mpcb",
       "refreshHours": 24,
       "health": "OK",
-      "lastRun": "2026-12-10T04:26:35.846Z",
+      "lastRun": "2026-12-11T06:55:16.980Z",
       "status": "OK",
-      "lastOk": "2026-12-10T04:26:35.846Z",
+      "lastOk": "2026-12-11T06:55:16.980Z",
       "error": null,
       "note": null,
       "recordCount": 20,
       "relevantCount": 0,
-      "durationMs": 1751
+      "durationMs": 2409
     },
     {
       "id": "cpc-parivesh",
@@ -540,10 +540,10 @@
       "connector": "page-watch",
       "refreshHours": 24,
       "health": "ERROR",
-      "lastRun": "2026-12-10T04:26:37.597Z",
+      "lastRun": "2026-12-11T06:55:19.389Z",
       "status": "ERROR",
       "error": "fetch failed (https://cpc.parivesh.nic.in/) – server sent an incomplete certificate chain; add its intermediate CA via the source \"caFile\" option (see README)",
-      "durationMs": 7339
+      "durationMs": 7375
     },
     {
       "id": "cpcb-whats-new",
@@ -552,13 +552,101 @@
       "connector": "page-watch",
       "refreshHours": 24,
       "health": "ERROR",
-      "lastRun": "2026-12-10T04:26:44.936Z",
+      "lastRun": "2026-12-11T06:55:26.764Z",
       "status": "ERROR",
-      "error": "fetch failed (https://cpcb.nic.in/)",
-      "durationMs": 6605
+      "error": "fetch failed (https://cpcb.nic.in/) – server sent an incomplete certificate chain; add its intermediate CA via the source \"caFile\" option (see README)",
+      "durationMs": 6769
     }
   ],
   "events": [
+    {
+      "id": "ee381ea39db897ea",
+      "at": "2026-12-11T06:55:10.575Z",
+      "sourceId": "mpcb-hearings-conducted",
+      "sourceName": "MPCB – Conducted public hearings",
+      "kind": "changed",
+      "recordKey": "b99cf75c54a62552",
+      "title": "Kalpavruksha Developers, C.S. No.: 5/600 of Malabar Hill-Cumbala Hill division at August Kranti Marg, “D-Ward”, Mumbai",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-conducted",
+      "proposalNo": null,
+      "status": "Public hearing 06-Oct-2012",
+      "track": "EC",
+      "stage": "Public hearing",
+      "projectIds": [],
+      "projectNames": [],
+      "discovered": false,
+      "changes": [
+        {
+          "field": "docs",
+          "from": "3 docs",
+          "to": "3 docs"
+        }
+      ],
+      "initial": false
+    },
+    {
+      "id": "d18bacb1b99f674f",
+      "at": "2026-12-11T06:54:38.192Z",
+      "sourceId": "mpcb-hearings-upcoming",
+      "sourceName": "MPCB – Upcoming public hearings",
+      "kind": "new",
+      "recordKey": "891c16398e76ea52",
+      "title": "Proposed stone quarry over gut nos-29/1/A, 29/1B at Mauza Kavadasi Barad Tq-.Bhiwapur, Dist-Nagpur over 4.04 Ha. proposed by Mr.Abhilekh Agrawal and his partners.",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "proposalNo": null,
+      "status": "Public hearing -",
+      "track": "EC",
+      "stage": "Public hearing",
+      "projectIds": [],
+      "projectNames": [],
+      "discovered": false,
+      "changes": [],
+      "initial": false
+    },
+    {
+      "id": "3371b80083aac7ba",
+      "at": "2026-12-11T06:54:38.192Z",
+      "sourceId": "mpcb-hearings-upcoming",
+      "sourceName": "MPCB – Upcoming public hearings",
+      "kind": "new",
+      "recordKey": "8a0e495835f71cef",
+      "title": "Proposed Road project connecting Kolhapur and Sindhudurg districts, passing through Bhudargad and Kudal Talukas, (Missing Link of SH-179). Proposed by The Executive Engineer, Public Works Department, Kankavli, Sindhudurg.",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "proposalNo": null,
+      "status": "Public hearing 04-Jan-2027",
+      "track": "EC",
+      "stage": "Public hearing",
+      "projectIds": [],
+      "projectNames": [],
+      "discovered": false,
+      "changes": [],
+      "initial": false
+    },
+    {
+      "id": "ab8e468ee84ae3e1",
+      "at": "2026-12-11T06:54:38.192Z",
+      "sourceId": "mpcb-hearings-upcoming",
+      "sourceName": "MPCB – Upcoming public hearings",
+      "kind": "changed",
+      "recordKey": "c98113fcb2f15a7c",
+      "title": "Executive summary in English and Marathi for Proposed Expansion of manufacturing plant with Sponge Iron from 90,000 TPA to 5,28,000 TPA, MS Steel Ingots / Rolled products (finished) by Project of M/s. OFB Tech Ltd. at Chandrapur.",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "proposalNo": null,
+      "status": "Public hearing 05-Jan-2027",
+      "track": "EC",
+      "stage": "Public hearing",
+      "projectIds": [],
+      "projectNames": [],
+      "discovered": false,
+      "changes": [
+        {
+          "field": "docs",
+          "from": "2 docs",
+          "to": "3 docs"
+        }
+      ],
+      "initial": false
+    },
     {
       "id": "4a1f565c42aecb21",
       "at": "2026-12-10T04:26:30.753Z",
@@ -8452,82 +8540,6 @@
       "discovered": false,
       "changes": [],
       "initial": false
-    },
-    {
-      "id": "531b212d48461272",
-      "at": "2026-12-09T00:24:30.383Z",
-      "sourceId": "parivesh-committees",
-      "sourceName": "PARIVESH – EAC / SEAC / FAC agendas & minutes",
-      "kind": "new",
-      "recordKey": "MoMCatB-Mom-51858",
-      "title": "SEAC (State) Minutes: 269TH SEIAA AP MEETING -DAY3",
-      "url": "http://environmentclearance.nic.in/writereaddata/FormB/agenda/2608202544527061269THSEIAAAPMEETING-DAY3-.pdf",
-      "proposalNo": null,
-      "status": "Minutes published",
-      "track": "EC",
-      "stage": "Appraisal (EAC/SEAC)",
-      "projectIds": [],
-      "projectNames": [],
-      "discovered": false,
-      "changes": [],
-      "initial": false
-    },
-    {
-      "id": "94e3db1a2ee1c2c3",
-      "at": "2026-12-09T00:24:30.383Z",
-      "sourceId": "parivesh-committees",
-      "sourceName": "PARIVESH – EAC / SEAC / FAC agendas & minutes",
-      "kind": "new",
-      "recordKey": "MoMCatB-Mom-51860",
-      "title": "SEAC (State) Minutes: SEAC-1 305 Day 4",
-      "url": "http://environmentclearance.nic.in/writereaddata/FormB/agenda/3008202533059131SEAC305Agenda_revised.pdf",
-      "proposalNo": null,
-      "status": "Minutes published",
-      "track": "EC",
-      "stage": "Appraisal (EAC/SEAC)",
-      "projectIds": [],
-      "projectNames": [],
-      "discovered": false,
-      "changes": [],
-      "initial": false
-    },
-    {
-      "id": "4d18b21886d2d737",
-      "at": "2026-12-09T00:24:30.383Z",
-      "sourceId": "parivesh-committees",
-      "sourceName": "PARIVESH – EAC / SEAC / FAC agendas & minutes",
-      "kind": "new",
-      "recordKey": "MoMCatB-Mom-51856",
-      "title": "SEAC (State) Minutes: 79th meeting of SEIAA (Reconstituted on 17.05.2023)",
-      "url": "http://environmentclearance.nic.in/writereaddata/FormB/agenda/210820254036668979thSEIAAagendaParivesh1.PDF",
-      "proposalNo": null,
-      "status": "Minutes published",
-      "track": "EC",
-      "stage": "Appraisal (EAC/SEAC)",
-      "projectIds": [],
-      "projectNames": [],
-      "discovered": false,
-      "changes": [],
-      "initial": false
-    },
-    {
-      "id": "a6b0d9ec7fe25e5f",
-      "at": "2026-12-09T00:24:30.383Z",
-      "sourceId": "parivesh-committees",
-      "sourceName": "PARIVESH – EAC / SEAC / FAC agendas & minutes",
-      "kind": "new",
-      "recordKey": "MoMCatB-Mom-51851",
-      "title": "SEAC (State) Minutes: 682nd Meeting Supplementary Agenda of SEAC-2",
-      "url": "http://environmentclearance.nic.in/writereaddata/FormB/agenda/1908202571407625Supplementaryagendaof682ndmeeting.pdf",
-      "proposalNo": null,
-      "status": "Minutes published",
-      "track": "EC",
-      "stage": "Appraisal (EAC/SEAC)",
-      "projectIds": [],
-      "projectNames": [],
-      "discovered": false,
-      "changes": [],
-      "initial": false
     }
   ],
   "discovered": [],
@@ -12321,6 +12333,28 @@
       "past": false
     },
     {
+      "key": "8a0e495835f71cef",
+      "title": "Proposed Road project connecting Kolhapur and Sindhudurg districts, passing through Bhudargad and Kudal Talukas, (Missing Link of SH-179). Proposed by The Executive Engineer, Public Works Department, Kankavli, Sindhudurg.",
+      "date": "2027-01-04",
+      "status": "Public hearing 04-Jan-2027",
+      "region": "Maharashtra",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "docs": [
+        {
+          "label": "Environmental Public Hearing Order",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2026-12/O_O_MissingLink_PWD.pdf"
+        }
+      ],
+      "sourceId": "mpcb-hearings-upcoming",
+      "projectIds": [],
+      "discovered": false,
+      "track": "EC",
+      "stage": "Public hearing",
+      "outcome": null,
+      "sourceName": "MPCB – Upcoming public hearings",
+      "past": false
+    },
+    {
       "key": "c98113fcb2f15a7c",
       "title": "Executive summary in English and Marathi for Proposed Expansion of manufacturing plant with Sponge Iron from 90,000 TPA to 5,28,000 TPA, MS Steel Ingots / Rolled products (finished) by Project of M/s. OFB Tech Ltd. at Chandrapur.",
       "date": "2027-01-05",
@@ -12331,6 +12365,10 @@
         {
           "label": "Executive Summary/CRZ Draft Notification",
           "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-11/OFB_Tech_Executive_Summary_English_R5.pdf"
+        },
+        {
+          "label": "Environmental Public Hearing Order",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2026-12/Office_Order_OFB.pdf"
         },
         {
           "label": "Remarks/Advertisement",
@@ -12345,6 +12383,23 @@
       "outcome": null,
       "sourceName": "MPCB – Upcoming public hearings",
       "past": false
+    },
+    {
+      "key": "891c16398e76ea52",
+      "title": "Proposed stone quarry over gut nos-29/1/A, 29/1B at Mauza Kavadasi Barad Tq-.Bhiwapur, Dist-Nagpur over 4.04 Ha. proposed by Mr.Abhilekh Agrawal and his partners.",
+      "date": null,
+      "status": "Public hearing -",
+      "region": "Maharashtra",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "docs": [],
+      "sourceId": "mpcb-hearings-upcoming",
+      "projectIds": [],
+      "discovered": false,
+      "track": "EC",
+      "stage": "Public hearing",
+      "outcome": null,
+      "sourceName": "MPCB – Upcoming public hearings",
+      "past": null
     },
     {
       "key": "eed19c26d2e7f838",
