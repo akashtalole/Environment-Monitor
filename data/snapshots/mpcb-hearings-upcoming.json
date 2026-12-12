@@ -1,6 +1,6 @@
 {
   "sourceId": "mpcb-hearings-upcoming",
-  "fetchedAt": "2026-12-11T06:54:38.192Z",
+  "fetchedAt": "2026-12-12T06:32:14.293Z",
   "records": {
     "c98113fcb2f15a7c": {
       "key": "c98113fcb2f15a7c",
@@ -44,14 +44,22 @@
       "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
       "docs": [
         {
+          "label": "Executive Summary/CRZ Draft Notification",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-12/Executive_ummary_missing_link_of_SH_179_Eng.pdf"
+        },
+        {
           "label": "Environmental Public Hearing Order",
           "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2026-12/O_O_MissingLink_PWD.pdf"
+        },
+        {
+          "label": "Remarks/Advertisement",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-12/Missing_Link_SH_The_Indian_Express.pdf"
         }
       ],
       "fields": {
         "hearingDate": "04-Jan-2027",
-        "remarks": null,
-        "documents": "Environmental Public Hearing Order"
+        "remarks": "Click Here",
+        "documents": "Executive Summary/CRZ Draft Notification, Environmental Public Hearing Order, Remarks/Advertisement"
       },
       "sourceId": "mpcb-hearings-upcoming",
       "projectIds": [],
@@ -2137,7 +2145,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2024-04/Dinanath%20Allied%20Steel%20Manufacturing%20Pvt.%20Ltd.%20MIDC%20Mul%252C%20Dist.%20Chandrapur%20-%20PH%20English%20Add.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2024-04/Dinanath%20Allied%20Steel%20Manufacturing%20Pvt.%20Ltd.%20MIDC%20Mul%252C%20Dist.%20Chandrapur%20-%20PH%20English%20Add.pdf"
         }
       ],
       "fields": {
@@ -2199,7 +2207,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2024-04/Rajuri%20Expansion%20PH%20Advertisement%20English.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2024-04/Rajuri%20Expansion%20PH%20Advertisement%20English.pdf"
         }
       ],
       "fields": {
@@ -2232,7 +2240,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2024-02/SunflagIronSteelCoLtdVisapurPHAdvertisementEnglish.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2024-02/SunflagIronSteelCoLtdVisapurPHAdvertisementEnglish.pdf"
         }
       ],
       "fields": {
@@ -2265,7 +2273,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2024-02/Public%20Hearing%20Advertisement%20Hingoli%20Sandghat%20March-24.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2024-02/Public%20Hearing%20Advertisement%20Hingoli%20Sandghat%20March-24.pdf"
         }
       ],
       "fields": {
@@ -2298,7 +2306,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2024-03/PhMoillimitedBhandara0001_3.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2024-03/PhMoillimitedBhandara0001_3.pdf"
         }
       ],
       "fields": {
@@ -2331,7 +2339,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2024-03/PHProposedauctionofsandghatsspotslocatedinAkkalkot_0.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2024-03/PHProposedauctionofsandghatsspotslocatedinAkkalkot_0.pdf"
         }
       ],
       "fields": {
@@ -2364,7 +2372,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2024-01/PH_Adv_English.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2024-01/PH_Adv_English.pdf"
         }
       ],
       "fields": {
@@ -2397,7 +2405,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2024-01/English%20Advertisement%20news%20paper.PNG"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2024-01/English%20Advertisement%20news%20paper.PNG"
         }
       ],
       "fields": {
@@ -2430,7 +2438,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2023-12/Mar%20and%20Eng%20Newspaper%20Advertisement.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2023-12/Mar%20and%20Eng%20Newspaper%20Advertisement.pdf"
         }
       ],
       "fields": {
@@ -2488,7 +2496,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2023-11/English%20Adv.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2023-11/English%20Adv.pdf"
         }
       ],
       "fields": {
@@ -2521,7 +2529,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2023-11/fees_submission_letter.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2023-11/fees_submission_letter.pdf"
         }
       ],
       "fields": {
@@ -2554,7 +2562,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2023-10/Eng%20Add.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2023-10/Eng%20Add.pdf"
         }
       ],
       "fields": {
@@ -2587,7 +2595,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2023-10/Water%20Resources%20English%20%20News%20Paper020.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2023-10/Water%20Resources%20English%20%20News%20Paper020.pdf"
         }
       ],
       "fields": {
@@ -3030,7 +3038,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2023-04/Adevertise%20Daily%20Times%20of%20India%20English.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2023-04/Adevertise%20Daily%20Times%20of%20India%20English.pdf"
         }
       ],
       "fields": {
@@ -3092,7 +3100,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2023-07/Ambuja%20Cements%20Limited%20Maratha%20Limestone%20Mine162.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2023-07/Ambuja%20Cements%20Limited%20Maratha%20Limestone%20Mine162.pdf"
         }
       ],
       "fields": {
@@ -3154,7 +3162,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2023-02/WCL%20Sasti%20Expansion%20OCM-%20English%20PH%20Advertisement.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2023-02/WCL%20Sasti%20Expansion%20OCM-%20English%20PH%20Advertisement.pdf"
         }
       ],
       "fields": {
@@ -3187,7 +3195,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2023-03/RCF%20Public%20Hearing_letter_compressed%20%25281%2529%20%25281%2529.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2023-03/RCF%20Public%20Hearing_letter_compressed%20%25281%2529%20%25281%2529.pdf"
         }
       ],
       "fields": {
@@ -3249,7 +3257,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2023-01/English%20Advertise.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2023-01/English%20Advertise.pdf"
         }
       ],
       "fields": {
@@ -4072,7 +4080,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2022-05/letter_dina_15052022.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2022-05/letter_dina_15052022.pdf"
         }
       ],
       "fields": {
@@ -4163,7 +4171,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2022-04/Forwarding%20letter%20of%20Pune%20ringe%20road.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2022-04/Forwarding%20letter%20of%20Pune%20ringe%20road.pdf"
         }
       ],
       "fields": {
@@ -6641,7 +6649,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2023-04/PH%20Advertisement%20TOI-13-04-2023.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2023-04/PH%20Advertisement%20TOI-13-04-2023.pdf"
         }
       ],
       "fields": {
@@ -6670,7 +6678,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2023-04/Ambuja%20Cement%20Limestone%20PH%20Ad-English.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2023-04/Ambuja%20Cement%20Limestone%20PH%20Ad-English.pdf"
         }
       ],
       "fields": {
@@ -6699,7 +6707,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2023-04/Ambuja%20Cement%20Clinker-PH%20Ad-English.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2023-04/Ambuja%20Cement%20Clinker-PH%20Ad-English.pdf"
         }
       ],
       "fields": {
@@ -7003,7 +7011,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2023-02/Covering%20Letter%20SRO%20MPCB.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2023-02/Covering%20Letter%20SRO%20MPCB.pdf"
         }
       ],
       "fields": {
@@ -7057,7 +7065,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2023-04/PH%20RCF%20Mahul_0.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2023-04/PH%20RCF%20Mahul_0.pdf"
         }
       ],
       "fields": {
@@ -7136,7 +7144,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2022-10/Grace%20Industries%20English%20Add.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2022-10/Grace%20Industries%20English%20Add.pdf"
         }
       ],
       "fields": {
@@ -7165,7 +7173,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2022-10/N%20N%20Global%20English%20Add.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2022-10/N%20N%20Global%20English%20Add.pdf"
         }
       ],
       "fields": {
@@ -7219,7 +7227,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2022-09/draft_eia_23092022_compressed_0.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2022-09/draft_eia_23092022_compressed_0.pdf"
         }
       ],
       "fields": {
@@ -7248,7 +7256,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2022-09/adver_26092022_0.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2022-09/adver_26092022_0.pdf"
         }
       ],
       "fields": {
