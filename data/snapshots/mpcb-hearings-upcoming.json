@@ -1,6 +1,6 @@
 {
   "sourceId": "mpcb-hearings-upcoming",
-  "fetchedAt": "2026-12-16T06:32:36.433Z",
+  "fetchedAt": "2026-12-16T21:42:13.718Z",
   "records": {
     "51aca102b9d54a8c": {
       "key": "51aca102b9d54a8c",
@@ -633,7 +633,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.ph%70/sites/default/files/public_hearing/remark/2026-09/PH_Advertisement_Abhishek_Rai_English_Times_of_India_%25281%2529.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-09/PH_Advertisement_Abhishek_Rai_English_Times_of_India_%25281%2529.pdf"
         }
       ],
       "fields": {
@@ -691,7 +691,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.ph%70/sites/default/files/public_hearing/remark/2026-09/Adv_English_Times_of_India.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-09/Adv_English_Times_of_India.pdf"
         }
       ],
       "fields": {
@@ -720,7 +720,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.ph%70/sites/default/files/public_hearing/remark/2026-10/Executive_summary_18.87_English.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-10/Executive_summary_18.87_English.pdf"
         }
       ],
       "fields": {
@@ -778,7 +778,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.ph%70/sites/default/files/public_hearing/remark/2026-09/SMPL_7.90HA_The_Hitavada_English_Advertisement_03_09_2026_0.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-09/SMPL_7.90HA_The_Hitavada_English_Advertisement_03_09_2026_0.pdf"
         }
       ],
       "fields": {
@@ -811,7 +811,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.ph%70/sites/default/files/public_hearing/remark/2026-09/SMPL5.45HA_TOI_English_Advertisement_03_09_2026.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-09/SMPL5.45HA_TOI_English_Advertisement_03_09_2026.pdf"
         }
       ],
       "fields": {
@@ -844,7 +844,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.ph%70/sites/default/files/public_hearing/remark/2026-11/Bhairavnath_Forwarding_Letter_0.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-11/Bhairavnath_Forwarding_Letter_0.pdf"
         }
       ],
       "fields": {
@@ -877,7 +877,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.ph%70/sites/default/files/public_hearing/remark/2026-11/OFB_Forwarding_Letter.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-11/OFB_Forwarding_Letter.pdf"
         }
       ],
       "fields": {
@@ -4406,6 +4406,56 @@
         "hearingDate": "28-Oct-2021",
         "remarks": null,
         "documents": "Executive Summary/CRZ Draft Notification, Environmental Public Hearing Order"
+      },
+      "sourceId": "mpcb-hearings-upcoming",
+      "projectIds": [],
+      "discovered": false,
+      "track": "EC",
+      "stage": "Public hearing",
+      "outcome": null
+    },
+    "f4f4ff2bfe5f302c": {
+      "key": "f4f4ff2bfe5f302c",
+      "title": "[Expansion of Steel Plant comprising of establishment of 90,000 Nm3/Hr. Coal Gasification Unit instead of EC permitted 62,640 Nm3/Hr., establishment of 8,00,000 TPA Gas based DRI plant instead of EC permitted 4,95,000 TPA, establishment of 9,000 TPA Sulphur Recover Unit instead of EC permitted 2,300 TPA, establishment of 7,92,000 TPA (1 x 80 T) Electric Arc Furnace instead of EC permitted 4,22,950 TPA (1 x 65 T), establishment of 2,000 TPD Air Separation Plant instead of EC permitted 1,000",
+      "date": null,
+      "status": "Public hearing -",
+      "region": "Maharashtra",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "docs": [
+        {
+          "label": "Executive Summary/CRZ Draft Notification",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-12/Executive_Summary_%28English%29_%5BGreta_Exp.%5D.pdf"
+        }
+      ],
+      "fields": {
+        "hearingDate": "-",
+        "remarks": null,
+        "documents": "Executive Summary/CRZ Draft Notification"
+      },
+      "sourceId": "mpcb-hearings-upcoming",
+      "projectIds": [],
+      "discovered": false,
+      "track": "EC",
+      "stage": "Public hearing",
+      "outcome": null
+    },
+    "1b9cc468b7364f8d": {
+      "key": "1b9cc468b7364f8d",
+      "title": "Proposed Expansion In Capacity of Kudgaon Harvit Bauxite Mine From 0.020 MTPATo 0.25 MTPA Having Mine Lease Area 50.21 Ha Located at Village Kudgaon and Harvit, Taluka Shrivardhan, District Raigad, State Maharashtra By M/s Western India Miners and Developers.",
+      "date": null,
+      "status": "Public hearing -",
+      "region": "Maharashtra",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "docs": [
+        {
+          "label": "Executive Summary/CRZ Draft Notification",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-12/Executive_Summary_MKH_03.12.2026.pdf"
+        }
+      ],
+      "fields": {
+        "hearingDate": "-",
+        "remarks": null,
+        "documents": "Executive Summary/CRZ Draft Notification"
       },
       "sourceId": "mpcb-hearings-upcoming",
       "projectIds": [],
@@ -8713,7 +8763,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2020-10/GlenmarkLifeScienceLtdremark19102020.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2020-10/GlenmarkLifeScienceLtdremark19102020.pdf"
         }
       ],
       "fields": {
