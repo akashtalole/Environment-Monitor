@@ -11,19 +11,19 @@
       "relevantCount": 0
     },
     "ec-legacy": {
-      "lastRun": "2026-12-13T05:13:05.744Z",
+      "lastRun": "2026-12-16T06:32:36.430Z",
       "status": "SKIPPED",
-      "lastOk": "2026-12-13T05:13:05.744Z",
+      "lastOk": "2026-12-16T06:32:36.430Z",
       "error": null,
       "note": "No ecLegacy ids on the watchlist",
       "recordCount": 0,
       "relevantCount": 0,
-      "durationMs": 4
+      "durationMs": 2
     },
     "fc-legacy": {
-      "lastRun": "2026-12-13T05:13:05.749Z",
+      "lastRun": "2026-12-16T06:32:36.432Z",
       "status": "SKIPPED",
-      "lastOk": "2026-12-13T05:13:05.749Z",
+      "lastOk": "2026-12-16T06:32:36.432Z",
       "error": null,
       "note": "No fcLegacy ids on the watchlist",
       "recordCount": 0,
@@ -31,14 +31,14 @@
       "durationMs": 1
     },
     "mpcb-hearings-upcoming": {
-      "lastRun": "2026-12-15T10:47:51.108Z",
+      "lastRun": "2026-12-16T06:32:36.433Z",
       "status": "OK",
-      "lastOk": "2026-12-15T10:47:51.108Z",
+      "lastOk": "2026-12-16T06:32:36.433Z",
       "error": null,
       "note": null,
-      "recordCount": 328,
+      "recordCount": 329,
       "relevantCount": 4,
-      "durationMs": 30520
+      "durationMs": 36990
     },
     "mpcb-hearings-conducted": {
       "lastRun": "2026-12-15T10:48:21.628Z",
@@ -73,10 +73,10 @@
       "durationMs": 7161
     },
     "parivesh-track": {
-      "lastRun": "2026-12-15T10:47:44.931Z",
+      "lastRun": "2026-12-16T06:32:33.379Z",
       "status": "ERROR",
       "error": "FP/MH/HYD/IRRIG/556376/2025: page.goto: net::ERR_CONNECTION_REFUSED at https://parivesh.nic.in/newupgrade/#/trackYourProposal\nCall log:\n  - navigating to \"https://parivesh.nic.in/newupgrade/#/trackYourProposal\", waiting until \"networkidle\"\n",
-      "durationMs": 1577,
+      "durationMs": 3051,
       "lastOk": "2026-12-11T06:35:00.522Z",
       "note": null,
       "recordCount": 0,

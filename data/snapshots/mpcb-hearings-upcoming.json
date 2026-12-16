@@ -1,6 +1,6 @@
 {
   "sourceId": "mpcb-hearings-upcoming",
-  "fetchedAt": "2026-12-15T10:47:51.108Z",
+  "fetchedAt": "2026-12-16T06:32:36.433Z",
   "records": {
     "51aca102b9d54a8c": {
       "key": "51aca102b9d54a8c",
@@ -21,6 +21,35 @@
       ],
       "fields": {
         "hearingDate": "19-Jan-2027",
+        "remarks": null,
+        "documents": "Executive Summary/CRZ Draft Notification, Environmental Public Hearing Order"
+      },
+      "sourceId": "mpcb-hearings-upcoming",
+      "projectIds": [],
+      "discovered": false,
+      "track": "EC",
+      "stage": "Public hearing",
+      "outcome": null
+    },
+    "7b8ec86bbfd903b6": {
+      "key": "7b8ec86bbfd903b6",
+      "title": "Proposed Manganese Ore Processing Plant at Village Survey No. 156, Mouza Khairlanjee P.H. No. 36, Tehsil Mohadi, District Bhandara Maharashtra by M/s. Shrisiyaram Metalloid Private Limited.",
+      "date": "2027-01-15",
+      "status": "Public hearing 15-Jan-2027",
+      "region": "Maharashtra",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "docs": [
+        {
+          "label": "Executive Summary/CRZ Draft Notification",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-12/Executive_summary.pdf"
+        },
+        {
+          "label": "Environmental Public Hearing Order",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2026-12/Approved_Letter_Shrisiyaram_Metalloid_Pvt_Ltd.pdf"
+        }
+      ],
+      "fields": {
+        "hearingDate": "15-Jan-2027",
         "remarks": null,
         "documents": "Executive Summary/CRZ Draft Notification, Environmental Public Hearing Order"
       },
@@ -81,6 +110,31 @@
         "hearingDate": "09-Jan-2027",
         "remarks": null,
         "documents": "Executive Summary/CRZ Draft Notification, Environmental Public Hearing Order"
+      },
+      "sourceId": "mpcb-hearings-upcoming",
+      "projectIds": [],
+      "discovered": false,
+      "track": "EC",
+      "stage": "Public hearing",
+      "outcome": null
+    },
+    "0f5e55818e14aa38": {
+      "key": "0f5e55818e14aa38",
+      "title": "Proposed product Expansion project of Cold Rolled Grain Oriented (CRGO) Electrical Steel from 3,05,000 MT/A to 4,00,000 MT/A. Proposed by M/s. JSW JFE Electrical Steel Nashik Private Limited, located at Village Wadivarhe, Post Gonde, Taluka Igatpuri, Nashik, State Maharashtra – 422403.",
+      "date": "2027-01-06",
+      "status": "Public hearing 06-Jan-2027",
+      "region": "Maharashtra",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "docs": [
+        {
+          "label": "Environmental Public Hearing Order",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2026-12/Approved_letter_JSW_JFE_Nashik.pdf"
+        }
+      ],
+      "fields": {
+        "hearingDate": "06-Jan-2027",
+        "remarks": null,
+        "documents": "Environmental Public Hearing Order"
       },
       "sourceId": "mpcb-hearings-upcoming",
       "projectIds": [],
@@ -579,7 +633,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-09/PH_Advertisement_Abhishek_Rai_English_Times_of_India_%25281%2529.pdf"
+          "url": "https://www.mpcb.gov.in/index.ph%70/sites/default/files/public_hearing/remark/2026-09/PH_Advertisement_Abhishek_Rai_English_Times_of_India_%25281%2529.pdf"
         }
       ],
       "fields": {
@@ -637,7 +691,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-09/Adv_English_Times_of_India.pdf"
+          "url": "https://www.mpcb.gov.in/index.ph%70/sites/default/files/public_hearing/remark/2026-09/Adv_English_Times_of_India.pdf"
         }
       ],
       "fields": {
@@ -666,7 +720,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-10/Executive_summary_18.87_English.pdf"
+          "url": "https://www.mpcb.gov.in/index.ph%70/sites/default/files/public_hearing/remark/2026-10/Executive_summary_18.87_English.pdf"
         }
       ],
       "fields": {
@@ -724,7 +778,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-09/SMPL_7.90HA_The_Hitavada_English_Advertisement_03_09_2026_0.pdf"
+          "url": "https://www.mpcb.gov.in/index.ph%70/sites/default/files/public_hearing/remark/2026-09/SMPL_7.90HA_The_Hitavada_English_Advertisement_03_09_2026_0.pdf"
         }
       ],
       "fields": {
@@ -757,7 +811,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-09/SMPL5.45HA_TOI_English_Advertisement_03_09_2026.pdf"
+          "url": "https://www.mpcb.gov.in/index.ph%70/sites/default/files/public_hearing/remark/2026-09/SMPL5.45HA_TOI_English_Advertisement_03_09_2026.pdf"
         }
       ],
       "fields": {
@@ -790,7 +844,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-11/Bhairavnath_Forwarding_Letter_0.pdf"
+          "url": "https://www.mpcb.gov.in/index.ph%70/sites/default/files/public_hearing/remark/2026-11/Bhairavnath_Forwarding_Letter_0.pdf"
         }
       ],
       "fields": {
@@ -823,7 +877,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-11/OFB_Forwarding_Letter.pdf"
+          "url": "https://www.mpcb.gov.in/index.ph%70/sites/default/files/public_hearing/remark/2026-11/OFB_Forwarding_Letter.pdf"
         }
       ],
       "fields": {
@@ -1663,7 +1717,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2025-11/PHVithhalraoVikhePatilSSK_0.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2025-11/PHVithhalraoVikhePatilSSK_0.pdf"
         }
       ],
       "fields": {
@@ -1696,7 +1750,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2025-08/Public_Hearing_newspaper_Cutting_English_Marathi_Ambuja.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2025-08/Public_Hearing_newspaper_Cutting_English_Marathi_Ambuja.pdf"
         }
       ],
       "fields": {
@@ -1758,7 +1812,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2025-09/PH_38_Sand_Ghats_Hingoli.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2025-09/PH_38_Sand_Ghats_Hingoli.pdf"
         }
       ],
       "fields": {
@@ -1816,7 +1870,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2025-05/English_Ad.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2025-05/English_Ad.pdf"
         }
       ],
       "fields": {
@@ -1961,7 +2015,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.ph%70/sites/default/files/public_hearing/remark/2025-05/Eng%20Add%20PKG-2.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2025-05/Eng%20Add%20PKG-2.pdf"
         }
       ],
       "fields": {
@@ -4360,6 +4414,31 @@
       "stage": "Public hearing",
       "outcome": null
     },
+    "40173f1e33a68e80": {
+      "key": "40173f1e33a68e80",
+      "title": "Proposed WAINGANGA NALGANGA RIVER LINK PROJECT (LINK 0 & LINK I: GHOSIKHURD RESERVOIR TO LOWER WARDHA RESERVOIR.. by WATER RESOURCES DEPARTMENT, GOVT. OF MAHARASHTRA GHOSIKHURD Nagpur.",
+      "date": null,
+      "status": "Public hearing -",
+      "region": "Maharashtra",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "docs": [
+        {
+          "label": "Executive Summary/CRZ Draft Notification",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-12/WNRLP_Link_0%2B1_Executive_Summary_English.pdf"
+        }
+      ],
+      "fields": {
+        "hearingDate": "-",
+        "remarks": null,
+        "documents": "Executive Summary/CRZ Draft Notification"
+      },
+      "sourceId": "mpcb-hearings-upcoming",
+      "projectIds": [],
+      "discovered": false,
+      "track": "EC",
+      "stage": "Public hearing",
+      "outcome": null
+    },
     "891c16398e76ea52": {
       "key": "891c16398e76ea52",
       "title": "Proposed stone quarry over gut nos-29/1/A, 29/1B at Mauza Kavadasi Barad Tq-.Bhiwapur, Dist-Nagpur over 4.04 Ha. proposed by Mr.Abhilekh Agrawal and his partners.",
@@ -4430,31 +4509,6 @@
       "stage": "Public hearing",
       "outcome": null
     },
-    "d6274d5aefe0127f": {
-      "key": "d6274d5aefe0127f",
-      "title": "Proposed Manganese Ore Processing Plant at Village Survey No. 156, Mouza Khairlanjee P.H. No. 36, Tehsil Mohadi, District Bhandara Maharashtra by M/s. Shrisiyaram Metalloid Private Limited.",
-      "date": null,
-      "status": "Public hearing -",
-      "region": "Maharashtra",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
-      "docs": [
-        {
-          "label": "Executive Summary/CRZ Draft Notification",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-12/Executive_summary.pdf"
-        }
-      ],
-      "fields": {
-        "hearingDate": "-",
-        "remarks": null,
-        "documents": "Executive Summary/CRZ Draft Notification"
-      },
-      "sourceId": "mpcb-hearings-upcoming",
-      "projectIds": [],
-      "discovered": false,
-      "track": "EC",
-      "stage": "Public hearing",
-      "outcome": null
-    },
     "f26281363bb08076": {
       "key": "f26281363bb08076",
       "title": "Proposed 120 KLPD Grain-Based Distillery with 3.4 MW Co-gen at Plot Vardi, Jalgaon, Maharashtra by M/s Chetas Agro products Private Limited.",
@@ -4501,31 +4555,6 @@
         "hearingDate": "-",
         "remarks": "Click Here",
         "documents": "Executive Summary/CRZ Draft Notification, Remarks/Advertisement"
-      },
-      "sourceId": "mpcb-hearings-upcoming",
-      "projectIds": [],
-      "discovered": false,
-      "track": "EC",
-      "stage": "Public hearing",
-      "outcome": null
-    },
-    "828950fec3a74004": {
-      "key": "828950fec3a74004",
-      "title": "Executive summary for proposed public hearing Proposed Manganese Ore Processing Plant at Village Survey No. 156, Mouza Khairlanjee P.H. No. 36, Tehsil Mohadi, District Bhandara Maharashtra by M/s. Shrisiyaram Metalloid Private Limited.",
-      "date": null,
-      "status": "Public hearing -",
-      "region": "Maharashtra",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
-      "docs": [
-        {
-          "label": "Executive Summary/CRZ Draft Notification",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-11/Executive_summary_ShriSiyaram.pdf"
-        }
-      ],
-      "fields": {
-        "hearingDate": "-",
-        "remarks": null,
-        "documents": "Executive Summary/CRZ Draft Notification"
       },
       "sourceId": "mpcb-hearings-upcoming",
       "projectIds": [],
