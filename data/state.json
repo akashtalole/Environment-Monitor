@@ -31,14 +31,14 @@
       "durationMs": 1
     },
     "mpcb-hearings-upcoming": {
-      "lastRun": "2026-12-18T06:32:27.794Z",
+      "lastRun": "2026-12-18T18:06:38.557Z",
       "status": "OK",
-      "lastOk": "2026-12-18T06:32:27.794Z",
+      "lastOk": "2026-12-18T18:06:38.557Z",
       "error": null,
       "note": null,
-      "recordCount": 332,
+      "recordCount": 333,
       "relevantCount": 4,
-      "durationMs": 35222
+      "durationMs": 34916
     },
     "mpcb-hearings-conducted": {
       "lastRun": "2026-12-18T06:33:03.016Z",
@@ -67,16 +67,16 @@
       "durationMs": 7564
     },
     "ec-minutes": {
-      "lastRun": "2026-12-12T06:32:07.132Z",
+      "lastRun": "2026-12-18T18:06:31.363Z",
       "status": "ERROR",
       "error": "fetch failed (https://environmentclearance.nic.in/report_uploaded_minutes.aspx) – server sent an incomplete certificate chain; add its intermediate CA via the source \"caFile\" option (see README)",
-      "durationMs": 7161
+      "durationMs": 7194
     },
     "parivesh-track": {
-      "lastRun": "2026-12-18T06:32:19.287Z",
+      "lastRun": "2026-12-18T18:06:28.614Z",
       "status": "ERROR",
       "error": "FP/MH/HYD/IRRIG/556376/2025: page.goto: net::ERR_CONNECTION_REFUSED at https://parivesh.nic.in/newupgrade/#/trackYourProposal\nCall log:\n  - navigating to \"https://parivesh.nic.in/newupgrade/#/trackYourProposal\", waiting until \"networkidle\"\n",
-      "durationMs": 3310,
+      "durationMs": 2749,
       "lastOk": "2026-12-11T06:35:00.522Z",
       "note": null,
       "recordCount": 0,

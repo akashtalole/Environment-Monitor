@@ -1,43 +1,5 @@
 [
   {
-    "id": "024ff09c7c84073c",
-    "at": "2026-12-09T00:24:30.383Z",
-    "sourceId": "parivesh-committees",
-    "sourceName": "PARIVESH – EAC / SEAC / FAC agendas & minutes",
-    "kind": "new",
-    "recordKey": "MoMCatB-Mom-45895",
-    "title": "SEAC (State) Minutes: 102nd Meeting",
-    "url": "http://environmentclearance.nic.in/writereaddata/FormB/agenda/2203202357682623102ndAgendaSEIAA.pdf",
-    "proposalNo": null,
-    "status": "Minutes published",
-    "track": "EC",
-    "stage": "Appraisal (EAC/SEAC)",
-    "projectIds": [],
-    "projectNames": [],
-    "discovered": false,
-    "changes": [],
-    "initial": false
-  },
-  {
-    "id": "4a041eb645ee6aa7",
-    "at": "2026-12-09T00:24:30.383Z",
-    "sourceId": "parivesh-committees",
-    "sourceName": "PARIVESH – EAC / SEAC / FAC agendas & minutes",
-    "kind": "new",
-    "recordKey": "MoMCatB-Mom-45881",
-    "title": "SEAC (State) Minutes: 243rd Meeting of State Level Expert Appraisal Committee-1 (SEAC-1)(DAY-1)(PART-1)",
-    "url": "http://environmentclearance.nic.in/writereaddata/FormB/agenda/2003202364791192243d1p1seac1agenda.pdf",
-    "proposalNo": null,
-    "status": "Minutes published",
-    "track": "EC",
-    "stage": "Appraisal (EAC/SEAC)",
-    "projectIds": [],
-    "projectNames": [],
-    "discovered": false,
-    "changes": [],
-    "initial": false
-  },
-  {
     "id": "f76d8df3963195aa",
     "at": "2026-12-09T00:24:30.383Z",
     "sourceId": "parivesh-committees",
@@ -96279,6 +96241,44 @@
         "to": "1 docs"
       }
     ],
+    "initial": false
+  },
+  {
+    "id": "4156caa9a08edfb3",
+    "at": "2026-12-18T18:06:38.557Z",
+    "sourceId": "mpcb-hearings-upcoming",
+    "sourceName": "MPCB – Upcoming public hearings",
+    "kind": "new",
+    "recordKey": "8f2a5bf3ef2e6486",
+    "title": "Proposed Construction of Greenfield Road of Navegaon More - Konsari (Steel Plant) to Hedri (Surjagarh Mines) vide GR no. RTF-2023/Cr.467/KA-8 dated 07.02.2024, for 84.638 km and revised Final Alignment vide GR no. RTF-2023/Cr.467/KA-8 dated 17.03.2026 for 85.75 km, Proposed by Maharashtra State Road Development Corporation Limited.",
+    "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+    "proposalNo": null,
+    "status": "Public hearing 21-Jan-2027",
+    "track": "EC",
+    "stage": "Public hearing",
+    "projectIds": [],
+    "projectNames": [],
+    "discovered": false,
+    "changes": [],
+    "initial": false
+  },
+  {
+    "id": "b23b64304c4e277d",
+    "at": "2026-12-18T18:06:38.557Z",
+    "sourceId": "mpcb-hearings-upcoming",
+    "sourceName": "MPCB – Upcoming public hearings",
+    "kind": "new",
+    "recordKey": "129fb1d33ef01f83",
+    "title": "Proposed WAINGANGA NALGANGA RIVER LINK PROJECT (LINK II: LOWER WARDHA to KATEPURNA), Proposed by WATER RESOURCES DEPARTMENT, GOVT. OF MAHARASHTRA GOSIKHURD REHABILITATION DIVISIONAL UNIT NAGPUR.",
+    "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+    "proposalNo": null,
+    "status": "Public hearing -",
+    "track": "EC",
+    "stage": "Public hearing",
+    "projectIds": [],
+    "projectNames": [],
+    "discovered": false,
+    "changes": [],
     "initial": false
   }
 ]
