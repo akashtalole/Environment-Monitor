@@ -1,6 +1,6 @@
 {
   "sourceId": "mpcb-hearings-conducted",
-  "fetchedAt": "2026-12-16T21:42:48.081Z",
+  "fetchedAt": "2026-12-18T06:33:03.016Z",
   "records": {
     "8fcb3759374d1be2": {
       "key": "8fcb3759374d1be2",
@@ -405,35 +405,6 @@
       "stage": "Public hearing",
       "outcome": null
     },
-    "a08eb089b60d3aae": {
-      "key": "a08eb089b60d3aae",
-      "title": "Western Coal Field Ltd., Wani North (Junad opencast coal mining project Expansion Project) at Tal-Wani, Dist-Yavatmal",
-      "date": "2012-10-10",
-      "status": "Public hearing 10-Oct-2012",
-      "region": "Maharashtra",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-conducted",
-      "docs": [
-        {
-          "label": "Executive Summary/CRZ Draft Notification",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2019-07/WCL_Ex.pdf"
-        },
-        {
-          "label": "Environmental public hearing order",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2019-07/E-116.pdf"
-        }
-      ],
-      "fields": {
-        "hearingDate": "10-Oct-2012",
-        "remarks": null,
-        "documents": "Executive Summary/CRZ Draft Notification, Environmental public hearing order"
-      },
-      "sourceId": "mpcb-hearings-conducted",
-      "projectIds": [],
-      "discovered": false,
-      "track": "EC",
-      "stage": "Public hearing",
-      "outcome": null
-    },
     "711872cf58e0b670": {
       "key": "711872cf58e0b670",
       "title": "Maharashtra State Mining Corporation Ltd., for thier Marki-Zari-Jamani-Adkoli opencast coal at Tal--Zari Jamni, Dist-Yavatmal",
@@ -449,6 +420,35 @@
         {
           "label": "Environmental public hearing order",
           "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2019-07/E-117.pdf"
+        }
+      ],
+      "fields": {
+        "hearingDate": "10-Oct-2012",
+        "remarks": null,
+        "documents": "Executive Summary/CRZ Draft Notification, Environmental public hearing order"
+      },
+      "sourceId": "mpcb-hearings-conducted",
+      "projectIds": [],
+      "discovered": false,
+      "track": "EC",
+      "stage": "Public hearing",
+      "outcome": null
+    },
+    "a08eb089b60d3aae": {
+      "key": "a08eb089b60d3aae",
+      "title": "Western Coal Field Ltd., Wani North (Junad opencast coal mining project Expansion Project) at Tal-Wani, Dist-Yavatmal",
+      "date": "2012-10-10",
+      "status": "Public hearing 10-Oct-2012",
+      "region": "Maharashtra",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-conducted",
+      "docs": [
+        {
+          "label": "Executive Summary/CRZ Draft Notification",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2019-07/WCL_Ex.pdf"
+        },
+        {
+          "label": "Environmental public hearing order",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2019-07/E-116.pdf"
         }
       ],
       "fields": {
@@ -836,6 +836,35 @@
       "stage": "Public hearing",
       "outcome": null
     },
+    "d49f4e62eebb957e": {
+      "key": "d49f4e62eebb957e",
+      "title": "Talati and Panthaky Associated Pvt. Ltd, C.S. No. 1 A/698, Malabar Hill Division, Bhulabhai Desai Marg, Mumbai",
+      "date": "2012-08-29",
+      "status": "Public hearing 29-Aug-2012",
+      "region": "Maharashtra",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-conducted",
+      "docs": [
+        {
+          "label": "Executive Summary/CRZ Draft Notification",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2019-07/Talati_Ex.pdf"
+        },
+        {
+          "label": "Environmental public hearing order",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2019-07/Talati.pdf"
+        }
+      ],
+      "fields": {
+        "hearingDate": "29-Aug-2012",
+        "remarks": null,
+        "documents": "Executive Summary/CRZ Draft Notification, Environmental public hearing order"
+      },
+      "sourceId": "mpcb-hearings-conducted",
+      "projectIds": [],
+      "discovered": false,
+      "track": "EC",
+      "stage": "Public hearing",
+      "outcome": null
+    },
     "6a7e6e6c4825271a": {
       "key": "6a7e6e6c4825271a",
       "title": "Gangamai Industries & Construction Ltd. At- Najik Babulgaon, Tq- Shevgaon, Dist- Ahmednagar",
@@ -857,35 +886,6 @@
         "hearingDate": "17-Aug-2012",
         "remarks": null,
         "documents": "Executive Summary/CRZ Draft Notification, Environmental public hearing order"
-      },
-      "sourceId": "mpcb-hearings-conducted",
-      "projectIds": [],
-      "discovered": false,
-      "track": "EC",
-      "stage": "Public hearing",
-      "outcome": null
-    },
-    "916be83e239fdc87": {
-      "key": "916be83e239fdc87",
-      "title": "Atul Enterprises",
-      "date": "2012-08-16",
-      "status": "Public hearing 16-Aug-2012",
-      "region": "Maharashtra",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-conducted",
-      "docs": [
-        {
-          "label": "Environmental public hearing order",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2019-07/atul_OO.pdf"
-        },
-        {
-          "label": "MOM",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/mom/2019-07/atul_minutes.pdf"
-        }
-      ],
-      "fields": {
-        "hearingDate": "16-Aug-2012",
-        "remarks": null,
-        "documents": "Environmental public hearing order, MOM"
       },
       "sourceId": "mpcb-hearings-conducted",
       "projectIds": [],
@@ -938,6 +938,35 @@
         {
           "label": "MOM",
           "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/mom/2019-07/bajaj_minutes.pdf"
+        }
+      ],
+      "fields": {
+        "hearingDate": "16-Aug-2012",
+        "remarks": null,
+        "documents": "Environmental public hearing order, MOM"
+      },
+      "sourceId": "mpcb-hearings-conducted",
+      "projectIds": [],
+      "discovered": false,
+      "track": "EC",
+      "stage": "Public hearing",
+      "outcome": null
+    },
+    "916be83e239fdc87": {
+      "key": "916be83e239fdc87",
+      "title": "Atul Enterprises",
+      "date": "2012-08-16",
+      "status": "Public hearing 16-Aug-2012",
+      "region": "Maharashtra",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-conducted",
+      "docs": [
+        {
+          "label": "Environmental public hearing order",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2019-07/atul_OO.pdf"
+        },
+        {
+          "label": "MOM",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/mom/2019-07/atul_minutes.pdf"
         }
       ],
       "fields": {
@@ -1111,7 +1140,7 @@
         },
         {
           "label": "MOM",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/mom/2019-07/NH-50.pdf"
+          "url": "https://www.mpcb.gov.in/index.ph%70/sites/default/files/public_hearing/mom/2019-07/NH-50.pdf"
         }
       ],
       "fields": {
@@ -1140,7 +1169,7 @@
         },
         {
           "label": "MOM",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/mom/2019-07/Lanco.pdf"
+          "url": "https://www.mpcb.gov.in/index.ph%70/sites/default/files/public_hearing/mom/2019-07/Lanco.pdf"
         }
       ],
       "fields": {
@@ -1194,7 +1223,7 @@
         },
         {
           "label": "MOM",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/mom/2019-07/karan-E.pdf"
+          "url": "https://www.mpcb.gov.in/index.ph%70/sites/default/files/public_hearing/mom/2019-07/karan-E.pdf"
         }
       ],
       "fields": {
@@ -1219,7 +1248,7 @@
       "docs": [
         {
           "label": "MOM",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/mom/2019-09/godawari_Irrigation.pdf"
+          "url": "https://www.mpcb.gov.in/index.ph%70/sites/default/files/public_hearing/mom/2019-09/godawari_Irrigation.pdf"
         }
       ],
       "fields": {
