@@ -1,6 +1,6 @@
 {
   "sourceId": "mpcb-hearings-upcoming",
-  "fetchedAt": "2026-12-25T07:39:19.266Z",
+  "fetchedAt": "2026-12-25T19:18:16.410Z",
   "records": {
     "8f2a5bf3ef2e6486": {
       "key": "8f2a5bf3ef2e6486",
@@ -190,7 +190,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2026-12/Advertisement_English_OFB_Tech_Ltd.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-12/Advertisement_English_OFB_Tech_Ltd.pdf"
         }
       ],
       "fields": {
@@ -223,7 +223,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2026-12/Missing_Link_SH_The_Indian_Express.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-12/Missing_Link_SH_The_Indian_Express.pdf"
         }
       ],
       "fields": {
