@@ -1,19 +1,19 @@
 {
   "sources": {
     "parivesh-committees": {
-      "lastRun": "2026-12-24T07:23:35.373Z",
+      "lastRun": "2026-12-25T07:39:07.001Z",
       "status": "ERROR",
       "error": "EAC (Central) Agenda: fetch failed (https://parivesh.nic.in/parivesh_api/proponentApplicant/getParivesh1AgendaMom?committee=CatA&workgroup=EC&type=Agenda&authority=Center)",
-      "durationMs": 5202,
+      "durationMs": 4814,
       "lastOk": "2026-12-11T06:53:32.178Z",
       "note": null,
       "recordCount": 31684,
       "relevantCount": 0
     },
     "ec-legacy": {
-      "lastRun": "2026-12-22T07:30:49.455Z",
+      "lastRun": "2026-12-25T07:39:11.815Z",
       "status": "SKIPPED",
-      "lastOk": "2026-12-22T07:30:49.455Z",
+      "lastOk": "2026-12-25T07:39:11.815Z",
       "error": null,
       "note": "No ecLegacy ids on the watchlist",
       "recordCount": 0,
@@ -21,9 +21,9 @@
       "durationMs": 2
     },
     "fc-legacy": {
-      "lastRun": "2026-12-22T07:30:49.457Z",
+      "lastRun": "2026-12-25T07:39:11.817Z",
       "status": "SKIPPED",
-      "lastOk": "2026-12-22T07:30:49.457Z",
+      "lastOk": "2026-12-25T07:39:11.817Z",
       "error": null,
       "note": "No fcLegacy ids on the watchlist",
       "recordCount": 0,
@@ -31,62 +31,62 @@
       "durationMs": 1
     },
     "mpcb-hearings-upcoming": {
-      "lastRun": "2026-12-24T19:30:21.247Z",
+      "lastRun": "2026-12-25T07:39:19.266Z",
       "status": "OK",
-      "lastOk": "2026-12-24T19:30:21.247Z",
+      "lastOk": "2026-12-25T07:39:19.266Z",
       "error": null,
       "note": null,
       "recordCount": 333,
       "relevantCount": 4,
-      "durationMs": 37046
+      "durationMs": 32865
     },
     "mpcb-hearings-conducted": {
-      "lastRun": "2026-12-24T07:24:08.451Z",
+      "lastRun": "2026-12-25T07:39:52.132Z",
       "status": "OK",
-      "lastOk": "2026-12-24T07:24:08.451Z",
+      "lastOk": "2026-12-25T07:39:52.132Z",
       "error": null,
       "note": null,
-      "recordCount": 45,
+      "recordCount": 44,
       "relevantCount": 0,
-      "durationMs": 5243
+      "durationMs": 4251
     },
     "mpcb-cac": {
-      "lastRun": "2026-12-24T07:24:13.694Z",
+      "lastRun": "2026-12-25T07:39:56.383Z",
       "status": "OK",
-      "lastOk": "2026-12-24T07:24:13.694Z",
+      "lastOk": "2026-12-25T07:39:56.383Z",
       "error": null,
       "note": null,
       "recordCount": 20,
       "relevantCount": 0,
-      "durationMs": 1445
+      "durationMs": 865
     },
     "cpc-parivesh": {
-      "lastRun": "2026-12-24T07:24:15.139Z",
+      "lastRun": "2026-12-25T07:39:57.248Z",
       "status": "ERROR",
       "error": "fetch failed (https://cpc.parivesh.nic.in/) – server sent an incomplete certificate chain; add its intermediate CA via the source \"caFile\" option (see README)",
-      "durationMs": 7609
+      "durationMs": 7350
     },
     "ec-minutes": {
-      "lastRun": "2026-12-18T18:06:31.363Z",
+      "lastRun": "2026-12-25T07:39:11.818Z",
       "status": "ERROR",
       "error": "fetch failed (https://environmentclearance.nic.in/report_uploaded_minutes.aspx) – server sent an incomplete certificate chain; add its intermediate CA via the source \"caFile\" option (see README)",
-      "durationMs": 7194
+      "durationMs": 7447
     },
     "parivesh-track": {
-      "lastRun": "2026-12-24T19:30:19.835Z",
+      "lastRun": "2026-12-25T07:39:04.471Z",
       "status": "ERROR",
       "error": "FP/MH/HYD/IRRIG/556376/2025: page.goto: net::ERR_CONNECTION_REFUSED at https://parivesh.nic.in/newupgrade/#/trackYourProposal\nCall log:\n  - navigating to \"https://parivesh.nic.in/newupgrade/#/trackYourProposal\", waiting until \"networkidle\"\n",
-      "durationMs": 1411,
+      "durationMs": 2530,
       "lastOk": "2026-12-11T06:35:00.522Z",
       "note": null,
       "recordCount": 0,
       "relevantCount": 0
     },
     "cpcb-whats-new": {
-      "lastRun": "2026-12-24T07:24:22.748Z",
+      "lastRun": "2026-12-25T07:40:04.598Z",
       "status": "ERROR",
       "error": "fetch failed (https://cpcb.nic.in/) – server sent an incomplete certificate chain; add its intermediate CA via the source \"caFile\" option (see README)",
-      "durationMs": 6783
+      "durationMs": 6694
     }
   }
 }
