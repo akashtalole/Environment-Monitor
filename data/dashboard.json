@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T07:09:27.162Z",
+  "generatedAt": "2026-12-27T18:29:02.219Z",
   "tracks": {
     "EC": [
       "ToR applied",
@@ -416,10 +416,10 @@
       "connector": "parivesh-track",
       "refreshHours": 12,
       "health": "ERROR",
-      "lastRun": "2026-12-27T07:08:20.245Z",
+      "lastRun": "2026-12-27T18:28:20.877Z",
       "status": "ERROR",
       "error": "FP/MH/HYD/IRRIG/556376/2025: page.goto: net::ERR_CONNECTION_REFUSED at https://parivesh.nic.in/newupgrade/#/trackYourProposal\nCall log:\n  - navigating to \"https://parivesh.nic.in/newupgrade/#/trackYourProposal\", waiting until \"networkidle\"\n",
-      "durationMs": 1533,
+      "durationMs": 3132,
       "lastOk": "2026-12-11T06:35:00.522Z",
       "note": null,
       "recordCount": 0,
@@ -492,14 +492,14 @@
       "connector": "mpcb",
       "refreshHours": 12,
       "health": "OK",
-      "lastRun": "2026-12-27T07:08:26.850Z",
+      "lastRun": "2026-12-27T18:28:24.009Z",
       "status": "OK",
-      "lastOk": "2026-12-27T07:08:26.850Z",
+      "lastOk": "2026-12-27T18:28:24.009Z",
       "error": null,
       "note": null,
       "recordCount": 333,
       "relevantCount": 4,
-      "durationMs": 37924
+      "durationMs": 37093
     },
     {
       "id": "mpcb-hearings-conducted",
@@ -559,6 +559,231 @@
     }
   ],
   "events": [
+    {
+      "id": "1ee64011d0b81047",
+      "at": "2026-12-27T18:28:24.009Z",
+      "sourceId": "mpcb-hearings-upcoming",
+      "sourceName": "MPCB – Upcoming public hearings",
+      "kind": "changed",
+      "recordKey": "b15732dac8314f3d",
+      "title": "Public hearing for M/s. G.R.Krishna Ferro Alloys Pvt. Ltd., Plot No. B-4, MIDC Mul, Tal. Mul, Dist. Chandrapur.",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "proposalNo": null,
+      "status": "Public hearing -",
+      "track": "EC",
+      "stage": "Public hearing",
+      "projectIds": [],
+      "projectNames": [],
+      "discovered": false,
+      "changes": [
+        {
+          "field": "docs",
+          "from": "2 docs",
+          "to": "2 docs"
+        }
+      ],
+      "initial": false
+    },
+    {
+      "id": "5981f1c10266fb97",
+      "at": "2026-12-27T18:28:24.009Z",
+      "sourceId": "mpcb-hearings-upcoming",
+      "sourceName": "MPCB – Upcoming public hearings",
+      "kind": "changed",
+      "recordKey": "cb6e574521cbc98b",
+      "title": "M/s. Rajuri Steels & Alloys Pvt. Ltd. Plot No. B-6,7,8, MIDC Mul, Tal. Mul, Dist. Chandrapur",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "proposalNo": null,
+      "status": "Public hearing -",
+      "track": "EC",
+      "stage": "Public hearing",
+      "projectIds": [],
+      "projectNames": [],
+      "discovered": false,
+      "changes": [
+        {
+          "field": "docs",
+          "from": "2 docs",
+          "to": "2 docs"
+        }
+      ],
+      "initial": false
+    },
+    {
+      "id": "3f6fd14b81aa0bb9",
+      "at": "2026-12-27T18:28:24.009Z",
+      "sourceId": "mpcb-hearings-upcoming",
+      "sourceName": "MPCB – Upcoming public hearings",
+      "kind": "changed",
+      "recordKey": "de0e50a74bd0106a",
+      "title": "M/s. Rajuri Steels & Alloys Pvt. Ltd. Plot No. A-29, MIDC Mul, Tal. Mul, Dist. Chandrapur",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "proposalNo": null,
+      "status": "Public hearing -",
+      "track": "EC",
+      "stage": "Public hearing",
+      "projectIds": [],
+      "projectNames": [],
+      "discovered": false,
+      "changes": [
+        {
+          "field": "docs",
+          "from": "2 docs",
+          "to": "2 docs"
+        }
+      ],
+      "initial": false
+    },
+    {
+      "id": "7ddefa5c04ac3ba4",
+      "at": "2026-12-27T18:28:24.009Z",
+      "sourceId": "mpcb-hearings-upcoming",
+      "sourceName": "MPCB – Upcoming public hearings",
+      "kind": "changed",
+      "recordKey": "5c057f65310ab610",
+      "title": "M/s. Rajuri Steels & Alloys Pvt. Ltd., Plot No. A-29, MIDC Mul, Tal. Mul, Dist. Chandrapur.",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "proposalNo": null,
+      "status": "Public hearing -",
+      "track": "EC",
+      "stage": "Public hearing",
+      "projectIds": [],
+      "projectNames": [],
+      "discovered": false,
+      "changes": [
+        {
+          "field": "docs",
+          "from": "2 docs",
+          "to": "2 docs"
+        }
+      ],
+      "initial": false
+    },
+    {
+      "id": "9d0ccdca5eba18f7",
+      "at": "2026-12-27T18:28:24.009Z",
+      "sourceId": "mpcb-hearings-upcoming",
+      "sourceName": "MPCB – Upcoming public hearings",
+      "kind": "changed",
+      "recordKey": "4e8e8d16f79dd838",
+      "title": "M/s. Dinanath Allied Steel Manufacturing Pvt. Ltd. Plot No B-3/1, Mul MIDC,Mul, District Chandrapur",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "proposalNo": null,
+      "status": "Public hearing 30-Nov-2021",
+      "track": "EC",
+      "stage": "Public hearing",
+      "projectIds": [],
+      "projectNames": [],
+      "discovered": false,
+      "changes": [
+        {
+          "field": "docs",
+          "from": "3 docs",
+          "to": "3 docs"
+        }
+      ],
+      "initial": false
+    },
+    {
+      "id": "1d5db0fc1eef1902",
+      "at": "2026-12-27T18:28:24.009Z",
+      "sourceId": "mpcb-hearings-upcoming",
+      "sourceName": "MPCB – Upcoming public hearings",
+      "kind": "changed",
+      "recordKey": "ffe053d9158aed6d",
+      "title": "15 Nos of Sand belts in the Hingoli District. Proposed by M/s. District Mining officer, Collector office Hingoli.",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "proposalNo": null,
+      "status": "Public hearing 05-Jan-2022",
+      "track": "EC",
+      "stage": "Public hearing",
+      "projectIds": [],
+      "projectNames": [],
+      "discovered": false,
+      "changes": [
+        {
+          "field": "docs",
+          "from": "3 docs",
+          "to": "3 docs"
+        }
+      ],
+      "initial": false
+    },
+    {
+      "id": "4b15bc2f1fa8f489",
+      "at": "2026-12-27T18:28:24.009Z",
+      "sourceId": "mpcb-hearings-upcoming",
+      "sourceName": "MPCB – Upcoming public hearings",
+      "kind": "changed",
+      "recordKey": "18824b726f83eada",
+      "title": "Environmental Public hearing for proposed 10 Nosof sand beltsat Tal-wasi, Tal-Paranda and Tal-Kallamb, Proposed by District Mining officer, Collector office, Osmanabad.",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "proposalNo": null,
+      "status": "Public hearing 31-Jan-2022",
+      "track": "EC",
+      "stage": "Public hearing",
+      "projectIds": [],
+      "projectNames": [],
+      "discovered": false,
+      "changes": [
+        {
+          "field": "docs",
+          "from": "3 docs",
+          "to": "3 docs"
+        }
+      ],
+      "initial": false
+    },
+    {
+      "id": "a2e0285c40c09929",
+      "at": "2026-12-27T18:28:24.009Z",
+      "sourceId": "mpcb-hearings-upcoming",
+      "sourceName": "MPCB – Upcoming public hearings",
+      "kind": "changed",
+      "recordKey": "8a0e495835f71cef",
+      "title": "Proposed Road project connecting Kolhapur and Sindhudurg districts, passing through Bhudargad and Kudal Talukas, (Missing Link of SH-179). Proposed by The Executive Engineer, Public Works Department, Kankavli, Sindhudurg.",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "proposalNo": null,
+      "status": "Public hearing 04-Jan-2027",
+      "track": "EC",
+      "stage": "Public hearing",
+      "projectIds": [],
+      "projectNames": [],
+      "discovered": false,
+      "changes": [
+        {
+          "field": "docs",
+          "from": "3 docs",
+          "to": "3 docs"
+        }
+      ],
+      "initial": false
+    },
+    {
+      "id": "2322ce962d77a4c7",
+      "at": "2026-12-27T18:28:24.009Z",
+      "sourceId": "mpcb-hearings-upcoming",
+      "sourceName": "MPCB – Upcoming public hearings",
+      "kind": "changed",
+      "recordKey": "c98113fcb2f15a7c",
+      "title": "Executive summary in English and Marathi for Proposed Expansion of manufacturing plant with Sponge Iron from 90,000 TPA to 5,28,000 TPA, MS Steel Ingots / Rolled products (finished) by Project of M/s. OFB Tech Ltd. at Chandrapur.",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "proposalNo": null,
+      "status": "Public hearing 05-Jan-2027",
+      "track": "EC",
+      "stage": "Public hearing",
+      "projectIds": [],
+      "projectNames": [],
+      "discovered": false,
+      "changes": [
+        {
+          "field": "docs",
+          "from": "3 docs",
+          "to": "3 docs"
+        }
+      ],
+      "initial": false
+    },
     {
       "id": "dfdb41d8d7b0c364",
       "at": "2026-12-27T07:09:04.774Z",
@@ -10199,195 +10424,6 @@
         }
       ],
       "initial": false
-    },
-    {
-      "id": "3b268a0df5fadb4c",
-      "at": "2026-12-09T00:25:37.358Z",
-      "sourceId": "mpcb-hearings-upcoming",
-      "sourceName": "MPCB – Upcoming public hearings",
-      "kind": "changed",
-      "recordKey": "eb8766d8a74f9e56",
-      "title": "Swastik Minerals Dolomite Mine @7.90 Ha For Dolomite Production @ 500000 TPA (Mine Lease Area 7.90Hectares), proposed by Swastik Minerals Dolomite Mine @7.90Ha KHASRA NO.693/1/2,693/2,694/1,694/2,694/3 VILLAGE ADEGAON, TEH. ZARI ZAMNI DIST. YAVATMAL.",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
-      "proposalNo": null,
-      "status": "Public hearing 08-Oct-2026",
-      "track": "EC",
-      "stage": "Public hearing",
-      "projectIds": [],
-      "projectNames": [],
-      "discovered": false,
-      "changes": [
-        {
-          "field": "docs",
-          "from": "2 docs",
-          "to": "2 docs"
-        }
-      ],
-      "initial": false
-    },
-    {
-      "id": "5c0588e1fafcd238",
-      "at": "2026-12-09T00:25:37.358Z",
-      "sourceId": "mpcb-hearings-upcoming",
-      "sourceName": "MPCB – Upcoming public hearings",
-      "kind": "changed",
-      "recordKey": "91dce6fb3728f195",
-      "title": "Environmental Public Hearing in respect of Proposed Nar Par Girna River Link Project, at Taluka-Surgana, Dist-Nashik, Proposed by M/s.Girna River Valley Project.Div-Nashik, Near Mico Cicle, Tryambak Road, Nashik.",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
-      "proposalNo": null,
-      "status": "Public hearing 21-Dec-2026",
-      "track": "EC",
-      "stage": "Public hearing",
-      "projectIds": [],
-      "projectNames": [],
-      "discovered": false,
-      "changes": [
-        {
-          "field": "docs",
-          "from": "3 docs",
-          "to": "3 docs"
-        }
-      ],
-      "initial": false
-    },
-    {
-      "id": "5ad95d7eb5fcf5e6",
-      "at": "2026-12-09T00:25:37.358Z",
-      "sourceId": "mpcb-hearings-upcoming",
-      "sourceName": "MPCB – Upcoming public hearings",
-      "kind": "changed",
-      "recordKey": "526fa0c767ceec95",
-      "title": "M/s. National Highways Authority of India, Project Implementation Unit, Nashik has submitted the proposal for 6 lane access controller Greenfield highway starting from junction with NH-60 at Adgaon (Km. 138.160) to Ahilyanagar (Km.290.000).",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
-      "proposalNo": null,
-      "status": "Public hearing 29-Dec-2026",
-      "track": "EC",
-      "stage": "Public hearing",
-      "projectIds": [],
-      "projectNames": [],
-      "discovered": false,
-      "changes": [
-        {
-          "field": "docs",
-          "from": "2 docs",
-          "to": "3 docs"
-        }
-      ],
-      "initial": false
-    },
-    {
-      "id": "f4e1f67a8128a1a0",
-      "at": "2026-12-09T00:24:30.383Z",
-      "sourceId": "parivesh-committees",
-      "sourceName": "PARIVESH – EAC / SEAC / FAC agendas & minutes",
-      "kind": "new",
-      "recordKey": "REC-Agenda-4310",
-      "title": "Regional Empowered Committee: Meeting",
-      "url": "https://forestsclearance.nic.in/writereaddata/SAG_Agenda/12118125312121125th_REC_Meeting_25Nov2026.pdf",
-      "proposalNo": null,
-      "status": "Agenda published",
-      "track": "EC",
-      "stage": "Appraisal (EAC/SEAC)",
-      "projectIds": [],
-      "projectNames": [],
-      "discovered": false,
-      "changes": [],
-      "initial": false
-    },
-    {
-      "id": "e6cec57f4304fcb4",
-      "at": "2026-12-09T00:24:30.383Z",
-      "sourceId": "parivesh-committees",
-      "sourceName": "PARIVESH – EAC / SEAC / FAC agendas & minutes",
-      "kind": "new",
-      "recordKey": "MoMCatB-Mom-53253",
-      "title": "SEAC (State) Minutes: 9th Meeting of SEIAA(Reconstituted on 31.08.2026)",
-      "url": "http://environmentclearance.nic.in/writereaddata/FormB/agenda/26112026248679189thSEIAAAgendaParivesh1.pdf",
-      "proposalNo": null,
-      "status": "Minutes published",
-      "track": "EC",
-      "stage": "Appraisal (EAC/SEAC)",
-      "projectIds": [],
-      "projectNames": [],
-      "discovered": false,
-      "changes": [],
-      "initial": false
-    },
-    {
-      "id": "63adb0d0c1de03b8",
-      "at": "2026-12-09T00:24:30.383Z",
-      "sourceId": "parivesh-committees",
-      "sourceName": "PARIVESH – EAC / SEAC / FAC agendas & minutes",
-      "kind": "new",
-      "recordKey": "MoMCatB-Mom-53252",
-      "title": "SEAC (State) Minutes: 357th SEIAA Meeting in Hybrid mode",
-      "url": "http://environmentclearance.nic.in/writereaddata/FormB/agenda/2611202686637912Generate_Agenda(7).pdf",
-      "proposalNo": null,
-      "status": "Minutes published",
-      "track": "EC",
-      "stage": "Appraisal (EAC/SEAC)",
-      "projectIds": [],
-      "projectNames": [],
-      "discovered": false,
-      "changes": [],
-      "initial": false
-    },
-    {
-      "id": "b21c3b83a80b6ee8",
-      "at": "2026-12-09T00:24:30.383Z",
-      "sourceId": "parivesh-committees",
-      "sourceName": "PARIVESH – EAC / SEAC / FAC agendas & minutes",
-      "kind": "new",
-      "recordKey": "MoMCatB-Mom-53250",
-      "title": "SEAC (State) Minutes: 8th Meeting of SEIAA(Reconstituted on 31.08.2026)",
-      "url": "http://environmentclearance.nic.in/writereaddata/FormB/agenda/18112026599462878thSEIAAAgendaParivesh1.pdf",
-      "proposalNo": null,
-      "status": "Minutes published",
-      "track": "EC",
-      "stage": "Appraisal (EAC/SEAC)",
-      "projectIds": [],
-      "projectNames": [],
-      "discovered": false,
-      "changes": [],
-      "initial": false
-    },
-    {
-      "id": "4e98a92dd8cc6b4c",
-      "at": "2026-12-09T00:24:30.383Z",
-      "sourceId": "parivesh-committees",
-      "sourceName": "PARIVESH – EAC / SEAC / FAC agendas & minutes",
-      "kind": "new",
-      "recordKey": "MoMCatB-Mom-53249",
-      "title": "SEAC (State) Minutes: Agenda of 404th Meeting of SEAC-1",
-      "url": "http://environmentclearance.nic.in/writereaddata/FormB/agenda/1611202644533825404thAgenda.pdf",
-      "proposalNo": null,
-      "status": "Minutes published",
-      "track": "EC",
-      "stage": "Appraisal (EAC/SEAC)",
-      "projectIds": [],
-      "projectNames": [],
-      "discovered": false,
-      "changes": [],
-      "initial": false
-    },
-    {
-      "id": "ffe50a245e41eac7",
-      "at": "2026-12-09T00:24:30.383Z",
-      "sourceId": "parivesh-committees",
-      "sourceName": "PARIVESH – EAC / SEAC / FAC agendas & minutes",
-      "kind": "new",
-      "recordKey": "MoMCatB-Mom-53251",
-      "title": "SEAC (State) Minutes: 7th meeting of SEAC (Reconstituted on 31.08.2026)",
-      "url": "http://environmentclearance.nic.in/writereaddata/FormB/agenda/18112026585398187thSEACAgendaofParivesh1.pdf",
-      "proposalNo": null,
-      "status": "Minutes published",
-      "track": "EC",
-      "stage": "Appraisal (EAC/SEAC)",
-      "projectIds": [],
-      "projectNames": [],
-      "discovered": false,
-      "changes": [],
-      "initial": false
     }
   ],
   "discovered": [],
@@ -10622,7 +10658,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2022-05/letter_dina_15052022.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2022-05/letter_dina_15052022.pdf"
         }
       ],
       "sourceId": "mpcb-hearings-upcoming",
@@ -10704,7 +10740,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2022-02/hingoli_letter_15022022_0.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2022-02/hingoli_letter_15022022_0.pdf"
         }
       ],
       "sourceId": "mpcb-hearings-upcoming",
@@ -10812,7 +10848,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2022-03/letter_osmanabad_11032022_0.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2022-03/letter_osmanabad_11032022_0.pdf"
         }
       ],
       "sourceId": "mpcb-hearings-upcoming",
@@ -14168,7 +14204,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2026-12/Missing_Link_SH_The_Indian_Express.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-12/Missing_Link_SH_The_Indian_Express.pdf"
         }
       ],
       "sourceId": "mpcb-hearings-upcoming",
@@ -14198,7 +14234,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2026-12/Advertisement_English_OFB_Tech_Ltd.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-12/Advertisement_English_OFB_Tech_Ltd.pdf"
         }
       ],
       "sourceId": "mpcb-hearings-upcoming",
@@ -15801,7 +15837,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2024-04/Rajuri%20New%20Project%20PH%20Advertisement%20English.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2024-04/Rajuri%20New%20Project%20PH%20Advertisement%20English.pdf"
         }
       ],
       "sourceId": "mpcb-hearings-upcoming",
@@ -15827,7 +15863,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2024-03/Rajuri%20New%20Project%20PH%20Advertisement%20English.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2024-03/Rajuri%20New%20Project%20PH%20Advertisement%20English.pdf"
         }
       ],
       "sourceId": "mpcb-hearings-upcoming",
@@ -15853,7 +15889,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2024-03/Rajuri%20Expansion%20PH%20Advertisement%20English.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2024-03/Rajuri%20Expansion%20PH%20Advertisement%20English.pdf"
         }
       ],
       "sourceId": "mpcb-hearings-upcoming",
@@ -15879,7 +15915,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2024-02/GRKrishnaFerroAlloyPHAdvertisementEnglish.pdf"
+          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2024-02/GRKrishnaFerroAlloyPHAdvertisementEnglish.pdf"
         }
       ],
       "sourceId": "mpcb-hearings-upcoming",
