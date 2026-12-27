@@ -1,62 +1,5 @@
 [
   {
-    "id": "dbc2dd2c1f0d8d65",
-    "at": "2026-12-09T00:24:30.383Z",
-    "sourceId": "parivesh-committees",
-    "sourceName": "PARIVESH – EAC / SEAC / FAC agendas & minutes",
-    "kind": "new",
-    "recordKey": "MoMCatB-Mom-46288",
-    "title": "SEAC (State) Minutes: Meeting Notice for the 5A.58th Meeting of the State Level Expert Appraisal Committee (SEAC)-1, (Raj.), scheduled to be held on 11th, 12th and 13th April, 2023. Additional-4",
-    "url": "http://environmentclearance.nic.in/writereaddata/FormB/agenda/0405202377488382MN58.pdf",
-    "proposalNo": null,
-    "status": "Minutes published",
-    "track": "EC",
-    "stage": "Appraisal (EAC/SEAC)",
-    "projectIds": [],
-    "projectNames": [],
-    "discovered": false,
-    "changes": [],
-    "initial": false
-  },
-  {
-    "id": "d04378cee56ab937",
-    "at": "2026-12-09T00:24:30.383Z",
-    "sourceId": "parivesh-committees",
-    "sourceName": "PARIVESH – EAC / SEAC / FAC agendas & minutes",
-    "kind": "new",
-    "recordKey": "MoMCatB-Mom-46046",
-    "title": "SEAC (State) Minutes: 258th Meeting of SEIAA (DAY-4)(PART-C)",
-    "url": "http://environmentclearance.nic.in/writereaddata/FormB/agenda/0604202380368531258thseiaaagenda.pdf",
-    "proposalNo": null,
-    "status": "Minutes published",
-    "track": "EC",
-    "stage": "Appraisal (EAC/SEAC)",
-    "projectIds": [],
-    "projectNames": [],
-    "discovered": false,
-    "changes": [],
-    "initial": false
-  },
-  {
-    "id": "488e9997b70bbffd",
-    "at": "2026-12-09T00:24:30.383Z",
-    "sourceId": "parivesh-committees",
-    "sourceName": "PARIVESH – EAC / SEAC / FAC agendas & minutes",
-    "kind": "new",
-    "recordKey": "MoMCatB-Mom-45929",
-    "title": "SEAC (State) Minutes: AGENDA FOR 141TH SEAC MEETING TO BE HELD FROM 11TH TO 12TH APRIL 2023- PART-2",
-    "url": "http://environmentclearance.nic.in/writereaddata/FormB/agenda/1104202382962706141thSEACOnlineAgendaPart2.pdf",
-    "proposalNo": null,
-    "status": "Minutes published",
-    "track": "EC",
-    "stage": "Appraisal (EAC/SEAC)",
-    "projectIds": [],
-    "projectNames": [],
-    "discovered": false,
-    "changes": [],
-    "initial": false
-  },
-  {
     "id": "392a3fe2acce9c19",
     "at": "2026-12-09T00:24:30.383Z",
     "sourceId": "parivesh-committees",
@@ -97215,6 +97158,75 @@
         "to": "3 docs"
       }
     ],
+    "initial": false
+  },
+  {
+    "id": "e70ad81c7c319b84",
+    "at": "2026-12-27T07:08:26.850Z",
+    "sourceId": "mpcb-hearings-upcoming",
+    "sourceName": "MPCB – Upcoming public hearings",
+    "kind": "changed",
+    "recordKey": "c98113fcb2f15a7c",
+    "title": "Executive summary in English and Marathi for Proposed Expansion of manufacturing plant with Sponge Iron from 90,000 TPA to 5,28,000 TPA, MS Steel Ingots / Rolled products (finished) by Project of M/s. OFB Tech Ltd. at Chandrapur.",
+    "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+    "proposalNo": null,
+    "status": "Public hearing 05-Jan-2027",
+    "track": "EC",
+    "stage": "Public hearing",
+    "projectIds": [],
+    "projectNames": [],
+    "discovered": false,
+    "changes": [
+      {
+        "field": "docs",
+        "from": "3 docs",
+        "to": "3 docs"
+      }
+    ],
+    "initial": false
+  },
+  {
+    "id": "983d3f860431aa9c",
+    "at": "2026-12-27T07:08:26.850Z",
+    "sourceId": "mpcb-hearings-upcoming",
+    "sourceName": "MPCB – Upcoming public hearings",
+    "kind": "changed",
+    "recordKey": "8a0e495835f71cef",
+    "title": "Proposed Road project connecting Kolhapur and Sindhudurg districts, passing through Bhudargad and Kudal Talukas, (Missing Link of SH-179). Proposed by The Executive Engineer, Public Works Department, Kankavli, Sindhudurg.",
+    "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+    "proposalNo": null,
+    "status": "Public hearing 04-Jan-2027",
+    "track": "EC",
+    "stage": "Public hearing",
+    "projectIds": [],
+    "projectNames": [],
+    "discovered": false,
+    "changes": [
+      {
+        "field": "docs",
+        "from": "3 docs",
+        "to": "3 docs"
+      }
+    ],
+    "initial": false
+  },
+  {
+    "id": "dfdb41d8d7b0c364",
+    "at": "2026-12-27T07:09:04.774Z",
+    "sourceId": "mpcb-hearings-conducted",
+    "sourceName": "MPCB – Conducted public hearings",
+    "kind": "new",
+    "recordKey": "d49f4e62eebb957e",
+    "title": "Talati and Panthaky Associated Pvt. Ltd, C.S. No. 1 A/698, Malabar Hill Division, Bhulabhai Desai Marg, Mumbai",
+    "url": "https://www.mpcb.gov.in/en/public-hearing-conducted",
+    "proposalNo": null,
+    "status": "Public hearing 29-Aug-2012",
+    "track": "EC",
+    "stage": "Public hearing",
+    "projectIds": [],
+    "projectNames": [],
+    "discovered": false,
+    "changes": [],
     "initial": false
   }
 ]
