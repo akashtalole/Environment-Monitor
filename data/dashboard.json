@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T18:29:02.219Z",
+  "generatedAt": "2026-12-28T08:03:25.747Z",
   "tracks": {
     "EC": [
       "ToR applied",
@@ -416,10 +416,10 @@
       "connector": "parivesh-track",
       "refreshHours": 12,
       "health": "ERROR",
-      "lastRun": "2026-12-27T18:28:20.877Z",
+      "lastRun": "2026-12-28T08:02:15.587Z",
       "status": "ERROR",
       "error": "FP/MH/HYD/IRRIG/556376/2025: page.goto: net::ERR_CONNECTION_REFUSED at https://parivesh.nic.in/newupgrade/#/trackYourProposal\nCall log:\n  - navigating to \"https://parivesh.nic.in/newupgrade/#/trackYourProposal\", waiting until \"networkidle\"\n",
-      "durationMs": 3132,
+      "durationMs": 1379,
       "lastOk": "2026-12-11T06:35:00.522Z",
       "note": null,
       "recordCount": 0,
@@ -432,10 +432,10 @@
       "connector": "parivesh-committees",
       "refreshHours": 24,
       "health": "ERROR",
-      "lastRun": "2026-12-27T07:08:21.778Z",
+      "lastRun": "2026-12-28T08:02:16.966Z",
       "status": "ERROR",
       "error": "EAC (Central) Agenda: fetch failed (https://parivesh.nic.in/parivesh_api/proponentApplicant/getParivesh1AgendaMom?committee=CatA&workgroup=EC&type=Agenda&authority=Center)",
-      "durationMs": 5072,
+      "durationMs": 5214,
       "lastOk": "2026-12-11T06:53:32.178Z",
       "note": null,
       "recordCount": 31684,
@@ -448,14 +448,14 @@
       "connector": "ec-legacy",
       "refreshHours": 72,
       "health": "SKIPPED",
-      "lastRun": "2026-12-25T07:39:11.815Z",
+      "lastRun": "2026-12-28T08:02:22.181Z",
       "status": "SKIPPED",
-      "lastOk": "2026-12-25T07:39:11.815Z",
+      "lastOk": "2026-12-28T08:02:22.181Z",
       "error": null,
       "note": "No ecLegacy ids on the watchlist",
       "recordCount": 0,
       "relevantCount": 0,
-      "durationMs": 2
+      "durationMs": 1
     },
     {
       "id": "fc-legacy",
@@ -464,9 +464,9 @@
       "connector": "fc-legacy",
       "refreshHours": 72,
       "health": "SKIPPED",
-      "lastRun": "2026-12-25T07:39:11.817Z",
+      "lastRun": "2026-12-28T08:02:22.182Z",
       "status": "SKIPPED",
-      "lastOk": "2026-12-25T07:39:11.817Z",
+      "lastOk": "2026-12-28T08:02:22.182Z",
       "error": null,
       "note": "No fcLegacy ids on the watchlist",
       "recordCount": 0,
@@ -492,14 +492,14 @@
       "connector": "mpcb",
       "refreshHours": 12,
       "health": "OK",
-      "lastRun": "2026-12-27T18:28:24.009Z",
+      "lastRun": "2026-12-28T08:02:22.183Z",
       "status": "OK",
-      "lastOk": "2026-12-27T18:28:24.009Z",
+      "lastOk": "2026-12-28T08:02:22.183Z",
       "error": null,
       "note": null,
       "recordCount": 333,
       "relevantCount": 4,
-      "durationMs": 37093
+      "durationMs": 39410
     },
     {
       "id": "mpcb-hearings-conducted",
@@ -508,14 +508,14 @@
       "connector": "mpcb",
       "refreshHours": 24,
       "health": "OK",
-      "lastRun": "2026-12-27T07:09:04.774Z",
+      "lastRun": "2026-12-28T08:03:01.593Z",
       "status": "OK",
-      "lastOk": "2026-12-27T07:09:04.774Z",
+      "lastOk": "2026-12-28T08:03:01.593Z",
       "error": null,
       "note": null,
-      "recordCount": 45,
+      "recordCount": 44,
       "relevantCount": 0,
-      "durationMs": 5683
+      "durationMs": 5948
     },
     {
       "id": "mpcb-cac",
@@ -524,14 +524,14 @@
       "connector": "mpcb",
       "refreshHours": 24,
       "health": "OK",
-      "lastRun": "2026-12-27T07:09:10.457Z",
+      "lastRun": "2026-12-28T08:03:07.541Z",
       "status": "OK",
-      "lastOk": "2026-12-27T07:09:10.457Z",
+      "lastOk": "2026-12-28T08:03:07.541Z",
       "error": null,
       "note": null,
       "recordCount": 20,
       "relevantCount": 0,
-      "durationMs": 1774
+      "durationMs": 2904
     },
     {
       "id": "cpc-parivesh",
@@ -540,10 +540,10 @@
       "connector": "page-watch",
       "refreshHours": 24,
       "health": "ERROR",
-      "lastRun": "2026-12-27T07:09:12.231Z",
+      "lastRun": "2026-12-28T08:03:10.445Z",
       "status": "ERROR",
       "error": "fetch failed (https://cpc.parivesh.nic.in/) – server sent an incomplete certificate chain; add its intermediate CA via the source \"caFile\" option (see README)",
-      "durationMs": 7120
+      "durationMs": 7711
     },
     {
       "id": "cpcb-whats-new",
@@ -552,13 +552,188 @@
       "connector": "page-watch",
       "refreshHours": 24,
       "health": "ERROR",
-      "lastRun": "2026-12-27T07:09:19.351Z",
+      "lastRun": "2026-12-28T08:03:18.156Z",
       "status": "ERROR",
       "error": "fetch failed (https://cpcb.nic.in/) – server sent an incomplete certificate chain; add its intermediate CA via the source \"caFile\" option (see README)",
-      "durationMs": 6753
+      "durationMs": 6917
     }
   ],
   "events": [
+    {
+      "id": "a6cf7b1acb390316",
+      "at": "2026-12-28T08:02:22.183Z",
+      "sourceId": "mpcb-hearings-upcoming",
+      "sourceName": "MPCB – Upcoming public hearings",
+      "kind": "changed",
+      "recordKey": "b15732dac8314f3d",
+      "title": "Public hearing for M/s. G.R.Krishna Ferro Alloys Pvt. Ltd., Plot No. B-4, MIDC Mul, Tal. Mul, Dist. Chandrapur.",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "proposalNo": null,
+      "status": "Public hearing -",
+      "track": "EC",
+      "stage": "Public hearing",
+      "projectIds": [],
+      "projectNames": [],
+      "discovered": false,
+      "changes": [
+        {
+          "field": "docs",
+          "from": "2 docs",
+          "to": "2 docs"
+        }
+      ],
+      "initial": false
+    },
+    {
+      "id": "9d931d89e6f7ddee",
+      "at": "2026-12-28T08:02:22.183Z",
+      "sourceId": "mpcb-hearings-upcoming",
+      "sourceName": "MPCB – Upcoming public hearings",
+      "kind": "changed",
+      "recordKey": "cb6e574521cbc98b",
+      "title": "M/s. Rajuri Steels & Alloys Pvt. Ltd. Plot No. B-6,7,8, MIDC Mul, Tal. Mul, Dist. Chandrapur",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "proposalNo": null,
+      "status": "Public hearing -",
+      "track": "EC",
+      "stage": "Public hearing",
+      "projectIds": [],
+      "projectNames": [],
+      "discovered": false,
+      "changes": [
+        {
+          "field": "docs",
+          "from": "2 docs",
+          "to": "2 docs"
+        }
+      ],
+      "initial": false
+    },
+    {
+      "id": "b4174dcde76b77b6",
+      "at": "2026-12-28T08:02:22.183Z",
+      "sourceId": "mpcb-hearings-upcoming",
+      "sourceName": "MPCB – Upcoming public hearings",
+      "kind": "changed",
+      "recordKey": "de0e50a74bd0106a",
+      "title": "M/s. Rajuri Steels & Alloys Pvt. Ltd. Plot No. A-29, MIDC Mul, Tal. Mul, Dist. Chandrapur",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "proposalNo": null,
+      "status": "Public hearing -",
+      "track": "EC",
+      "stage": "Public hearing",
+      "projectIds": [],
+      "projectNames": [],
+      "discovered": false,
+      "changes": [
+        {
+          "field": "docs",
+          "from": "2 docs",
+          "to": "2 docs"
+        }
+      ],
+      "initial": false
+    },
+    {
+      "id": "5ca4dd13beac2c12",
+      "at": "2026-12-28T08:02:22.183Z",
+      "sourceId": "mpcb-hearings-upcoming",
+      "sourceName": "MPCB – Upcoming public hearings",
+      "kind": "changed",
+      "recordKey": "5c057f65310ab610",
+      "title": "M/s. Rajuri Steels & Alloys Pvt. Ltd., Plot No. A-29, MIDC Mul, Tal. Mul, Dist. Chandrapur.",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "proposalNo": null,
+      "status": "Public hearing -",
+      "track": "EC",
+      "stage": "Public hearing",
+      "projectIds": [],
+      "projectNames": [],
+      "discovered": false,
+      "changes": [
+        {
+          "field": "docs",
+          "from": "2 docs",
+          "to": "2 docs"
+        }
+      ],
+      "initial": false
+    },
+    {
+      "id": "e6dbf61e2c7158a0",
+      "at": "2026-12-28T08:02:22.183Z",
+      "sourceId": "mpcb-hearings-upcoming",
+      "sourceName": "MPCB – Upcoming public hearings",
+      "kind": "changed",
+      "recordKey": "4e8e8d16f79dd838",
+      "title": "M/s. Dinanath Allied Steel Manufacturing Pvt. Ltd. Plot No B-3/1, Mul MIDC,Mul, District Chandrapur",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "proposalNo": null,
+      "status": "Public hearing 30-Nov-2021",
+      "track": "EC",
+      "stage": "Public hearing",
+      "projectIds": [],
+      "projectNames": [],
+      "discovered": false,
+      "changes": [
+        {
+          "field": "docs",
+          "from": "3 docs",
+          "to": "3 docs"
+        }
+      ],
+      "initial": false
+    },
+    {
+      "id": "b10675223e4b2ff2",
+      "at": "2026-12-28T08:02:22.183Z",
+      "sourceId": "mpcb-hearings-upcoming",
+      "sourceName": "MPCB – Upcoming public hearings",
+      "kind": "changed",
+      "recordKey": "ffe053d9158aed6d",
+      "title": "15 Nos of Sand belts in the Hingoli District. Proposed by M/s. District Mining officer, Collector office Hingoli.",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "proposalNo": null,
+      "status": "Public hearing 05-Jan-2022",
+      "track": "EC",
+      "stage": "Public hearing",
+      "projectIds": [],
+      "projectNames": [],
+      "discovered": false,
+      "changes": [
+        {
+          "field": "docs",
+          "from": "3 docs",
+          "to": "3 docs"
+        }
+      ],
+      "initial": false
+    },
+    {
+      "id": "e2b0e48b671dd79d",
+      "at": "2026-12-28T08:02:22.183Z",
+      "sourceId": "mpcb-hearings-upcoming",
+      "sourceName": "MPCB – Upcoming public hearings",
+      "kind": "changed",
+      "recordKey": "18824b726f83eada",
+      "title": "Environmental Public hearing for proposed 10 Nosof sand beltsat Tal-wasi, Tal-Paranda and Tal-Kallamb, Proposed by District Mining officer, Collector office, Osmanabad.",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "proposalNo": null,
+      "status": "Public hearing 31-Jan-2022",
+      "track": "EC",
+      "stage": "Public hearing",
+      "projectIds": [],
+      "projectNames": [],
+      "discovered": false,
+      "changes": [
+        {
+          "field": "docs",
+          "from": "3 docs",
+          "to": "3 docs"
+        }
+      ],
+      "initial": false
+    },
     {
       "id": "1ee64011d0b81047",
       "at": "2026-12-27T18:28:24.009Z",
@@ -10253,177 +10428,6 @@
       "discovered": false,
       "changes": [],
       "initial": false
-    },
-    {
-      "id": "f26d22ce79b76bb0",
-      "at": "2026-12-09T00:25:37.358Z",
-      "sourceId": "mpcb-hearings-upcoming",
-      "sourceName": "MPCB – Upcoming public hearings",
-      "kind": "changed",
-      "recordKey": "48b795dc54ee7bdd",
-      "title": "Meghare Bauxite Mine Lease Area-55.06 Ha,Village, Meghare, Tal-Shrivardhan, Dist-Raigad.",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
-      "proposalNo": null,
-      "status": "Public hearing 09-Jun-2026",
-      "track": "EC",
-      "stage": "Public hearing",
-      "projectIds": [],
-      "projectNames": [],
-      "discovered": false,
-      "changes": [
-        {
-          "field": "docs",
-          "from": "3 docs",
-          "to": "3 docs"
-        }
-      ],
-      "initial": false
-    },
-    {
-      "id": "1402769fa878aa55",
-      "at": "2026-12-09T00:25:37.358Z",
-      "sourceId": "mpcb-hearings-upcoming",
-      "sourceName": "MPCB – Upcoming public hearings",
-      "kind": "changed",
-      "recordKey": "8bd10add21f97195",
-      "title": "M/s. Tessenderlo Kerley India Private Limited, Plot No. 303, Sector-3, JNPT SEZ, Savarkhed Village, Tal. Uran, Dist. Raigad for upload at Board's website. dt 16.06.2026",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
-      "proposalNo": null,
-      "status": "Public hearing 16-Jun-2026",
-      "track": "EC",
-      "stage": "Public hearing",
-      "projectIds": [],
-      "projectNames": [],
-      "discovered": false,
-      "changes": [
-        {
-          "field": "docs",
-          "from": "3 docs",
-          "to": "3 docs"
-        }
-      ],
-      "initial": false
-    },
-    {
-      "id": "21904aca09376dd5",
-      "at": "2026-12-09T00:25:37.358Z",
-      "sourceId": "mpcb-hearings-upcoming",
-      "sourceName": "MPCB – Upcoming public hearings",
-      "kind": "new",
-      "recordKey": "5805899552901bcf",
-      "title": "Proposed Project of Malshej Ghat Bhorande Pumped Storage Project (1500 MW) Tehsil Junnar & Murbad, District Pune & Thane, Maharashtra. Proposed by M/s Adani Renewable Energy Fifty-Two Limited, Ahmedabad, Gujarat. (Pune II)",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
-      "proposalNo": null,
-      "status": "Public hearing 21-Aug-2026",
-      "track": "EC",
-      "stage": "Public hearing",
-      "projectIds": [
-        "malshej-ghat-bhorande-psp"
-      ],
-      "projectNames": [
-        "Malshej Ghat Bhorande Pumped Storage Project"
-      ],
-      "discovered": false,
-      "changes": [],
-      "initial": false
-    },
-    {
-      "id": "0e553f597f1d3d13",
-      "at": "2026-12-09T00:25:37.358Z",
-      "sourceId": "mpcb-hearings-upcoming",
-      "sourceName": "MPCB – Upcoming public hearings",
-      "kind": "new",
-      "recordKey": "a32a572456c5e32f",
-      "title": "MALSHEJ GHAT BHORANDE PUMPED STORAGE PROJECT (1500 MW) Tehsil Junnar & Murbad, District Pune & Thane, Maharashtra, proposed by M/s. M/s Adani Renewable Energy Fifty Two Limited Ahmedabad, Gujarat. (Kalyan III)",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
-      "proposalNo": null,
-      "status": "Public hearing 21-Aug-2026",
-      "track": "EC",
-      "stage": "Public hearing",
-      "projectIds": [
-        "malshej-ghat-bhorande-psp"
-      ],
-      "projectNames": [
-        "Malshej Ghat Bhorande Pumped Storage Project"
-      ],
-      "discovered": false,
-      "changes": [],
-      "initial": false
-    },
-    {
-      "id": "3ac7aef6869b79d2",
-      "at": "2026-12-09T00:25:37.358Z",
-      "sourceId": "mpcb-hearings-upcoming",
-      "sourceName": "MPCB – Upcoming public hearings",
-      "kind": "changed",
-      "recordKey": "64d850403813391a",
-      "title": "Proposed PH for “Establishment of Agrochemicals and Organic Chemicals Manufacturing Unit” At Plot No. B6, B7, B8, B9 & B10, MIDC Bhaler, Nandurbar, Maharashtra, Proposed by M/s OFB Tech Limited.",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
-      "proposalNo": null,
-      "status": "Public hearing 02-Sep-2026",
-      "track": "EC",
-      "stage": "Public hearing",
-      "projectIds": [],
-      "projectNames": [],
-      "discovered": false,
-      "changes": [
-        {
-          "field": "docs",
-          "from": "3 docs",
-          "to": "3 docs"
-        }
-      ],
-      "initial": false
-    },
-    {
-      "id": "2f27df02b00bace3",
-      "at": "2026-12-09T00:25:37.358Z",
-      "sourceId": "mpcb-hearings-upcoming",
-      "sourceName": "MPCB – Upcoming public hearings",
-      "kind": "changed",
-      "recordKey": "c4c681c754bd6eb0",
-      "title": "Proposed expansion of existing SCJ/Syrup/B Heavy Molasses/C Heavy Molasses based distillery from 50 KLPD to 95 KLPD capacity (capacity increased by 45 KLPD), existing Sugar unit from 5000 TCD to 6500 TCD (capacity increased by 1500 TCD) and Cogeneration Power plant from 14 MW to 20 MW (capacity increased by 6 MW) Proposed by By M/S. BHAIRAVNATH SUGAR WORKS LTD. (BSWL) At Gat no: 242, 273, 274, 278, 279, 798 & 797 Ternanagar, Dhoki Village, Taluka & District Dharashiv (Osmanabad).",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
-      "proposalNo": null,
-      "status": "Public hearing 11-Sep-2026",
-      "track": "EC",
-      "stage": "Public hearing",
-      "projectIds": [],
-      "projectNames": [],
-      "discovered": false,
-      "changes": [
-        {
-          "field": "docs",
-          "from": "3 docs",
-          "to": "3 docs"
-        }
-      ],
-      "initial": false
-    },
-    {
-      "id": "127d4e4984a394f3",
-      "at": "2026-12-09T00:25:37.358Z",
-      "sourceId": "mpcb-hearings-upcoming",
-      "sourceName": "MPCB – Upcoming public hearings",
-      "kind": "changed",
-      "recordKey": "30eda873171636cb",
-      "title": "Swastik Minerals Dolomite Mine @5.45Ha For Dolomite Production @ 300000 TPA (Mine Lease Area 5.45 Hectares),Proposed by Swastik Minerals Dolomite Mine @5.45Ha KHASRA NO.632/1,632/2,632/3 VILLAGE ADEGAON, TEH. ZARI ZAMNI,DIST. YAVATMAL. EIC is requested to upload the same on Board's web-site (Public hearing)",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
-      "proposalNo": null,
-      "status": "Public hearing 08-Oct-2026",
-      "track": "EC",
-      "stage": "Public hearing",
-      "projectIds": [],
-      "projectNames": [],
-      "discovered": false,
-      "changes": [
-        {
-          "field": "docs",
-          "from": "3 docs",
-          "to": "3 docs"
-        }
-      ],
-      "initial": false
     }
   ],
   "discovered": [],
@@ -10658,7 +10662,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2022-05/letter_dina_15052022.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2022-05/letter_dina_15052022.pdf"
         }
       ],
       "sourceId": "mpcb-hearings-upcoming",
@@ -10740,7 +10744,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2022-02/hingoli_letter_15022022_0.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2022-02/hingoli_letter_15022022_0.pdf"
         }
       ],
       "sourceId": "mpcb-hearings-upcoming",
@@ -10848,7 +10852,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2022-03/letter_osmanabad_11032022_0.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2022-03/letter_osmanabad_11032022_0.pdf"
         }
       ],
       "sourceId": "mpcb-hearings-upcoming",
@@ -15837,7 +15841,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2024-04/Rajuri%20New%20Project%20PH%20Advertisement%20English.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2024-04/Rajuri%20New%20Project%20PH%20Advertisement%20English.pdf"
         }
       ],
       "sourceId": "mpcb-hearings-upcoming",
@@ -15863,7 +15867,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2024-03/Rajuri%20New%20Project%20PH%20Advertisement%20English.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2024-03/Rajuri%20New%20Project%20PH%20Advertisement%20English.pdf"
         }
       ],
       "sourceId": "mpcb-hearings-upcoming",
@@ -15889,7 +15893,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2024-03/Rajuri%20Expansion%20PH%20Advertisement%20English.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2024-03/Rajuri%20Expansion%20PH%20Advertisement%20English.pdf"
         }
       ],
       "sourceId": "mpcb-hearings-upcoming",
@@ -15915,7 +15919,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2024-02/GRKrishnaFerroAlloyPHAdvertisementEnglish.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2024-02/GRKrishnaFerroAlloyPHAdvertisementEnglish.pdf"
         }
       ],
       "sourceId": "mpcb-hearings-upcoming",
