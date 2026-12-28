@@ -1,6 +1,6 @@
 {
   "sourceId": "mpcb-hearings-upcoming",
-  "fetchedAt": "2026-12-28T08:02:22.183Z",
+  "fetchedAt": "2026-12-28T23:20:52.366Z",
   "records": {
     "8f2a5bf3ef2e6486": {
       "key": "8f2a5bf3ef2e6486",
@@ -387,35 +387,6 @@
       "stage": "Public hearing",
       "outcome": null
     },
-    "f0a5140334bd6d80": {
-      "key": "f0a5140334bd6d80",
-      "title": "CHIKLA MANGANESE MINING LEASE (70.831 Ha) Chikla Manganese Mining project M/s. Moil Ltd, M.L. Area 70.831 Ha,Fresh EC application producre for 200000 TPA, Villages-Chikla, Tehsil-Tumsar, Dist-Bhandara.",
-      "date": "2026-12-02",
-      "status": "Public hearing 02-Dec-2026",
-      "region": "Maharashtra",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
-      "docs": [
-        {
-          "label": "Executive Summary/CRZ Draft Notification",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-10/Executive_Summary_English.pdf"
-        },
-        {
-          "label": "Environmental Public Hearing Order",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2026-11/Moil_Office_Order.pdf"
-        }
-      ],
-      "fields": {
-        "hearingDate": "02-Dec-2026",
-        "remarks": null,
-        "documents": "Executive Summary/CRZ Draft Notification, Environmental Public Hearing Order"
-      },
-      "sourceId": "mpcb-hearings-upcoming",
-      "projectIds": [],
-      "discovered": false,
-      "track": "EC",
-      "stage": "Public hearing",
-      "outcome": null
-    },
     "52e71ac7f528cd72": {
       "key": "52e71ac7f528cd72",
       "title": "Proposed by M/s. Vintage Wines Private Limited. Expansion of the Winery Unit from 500 KL/A to 6,000 KL/A and New Distillery Unit (Non-molasses based) of 600 KL/A At Gat No. 71, Village Gitakunj (Kundewadi), Tal. Niphad, Dist. Nashik.",
@@ -470,35 +441,6 @@
       "stage": "Public hearing",
       "outcome": null
     },
-    "d9692395d79b75c7": {
-      "key": "d9692395d79b75c7",
-      "title": "Public hearing for GAURI CENTRAL OPENCAST PROJECT (Capacity Expansion: From 0.6 MTPA to 7.00 MTPA & Lease Area Expansion: From 334.13 ha to 1521.62 ha) Project Location: Arvi, Khairgaon, Khamona, Mathara, Antargaon, Muthara, Gauri & Goigaon Villages, Tehsil-Rajura, Distt.-Chandrapur Proposed by M/s.WESTERN COALFIELDS LIMITED.",
-      "date": "2026-11-26",
-      "status": "Public hearing 26-Nov-2026",
-      "region": "Maharashtra",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
-      "docs": [
-        {
-          "label": "Executive Summary/CRZ Draft Notification",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-09/Summary_EIA_Gauri_Central_OC_7_Mtpa_English.pdf"
-        },
-        {
-          "label": "Environmental Public Hearing Order",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2026-11/WCL%20Office%20Order.pdf"
-        }
-      ],
-      "fields": {
-        "hearingDate": "26-Nov-2026",
-        "remarks": null,
-        "documents": "Executive Summary/CRZ Draft Notification, Environmental Public Hearing Order"
-      },
-      "sourceId": "mpcb-hearings-upcoming",
-      "projectIds": [],
-      "discovered": false,
-      "track": "EC",
-      "stage": "Public hearing",
-      "outcome": null
-    },
     "d7f58e80a576a6a6": {
       "key": "d7f58e80a576a6a6",
       "title": "Proposed Construction of Nagpur—Chandrapur Access Controlled Expressway (Wardha District Component). Proposed by M/s.Executive Engineer, Maharashtra State Road Development Corporation",
@@ -545,39 +487,6 @@
         "hearingDate": "17-Nov-2026",
         "remarks": null,
         "documents": "Executive Summary/CRZ Draft Notification, Environmental Public Hearing Order"
-      },
-      "sourceId": "mpcb-hearings-upcoming",
-      "projectIds": [],
-      "discovered": false,
-      "track": "EC",
-      "stage": "Public hearing",
-      "outcome": null
-    },
-    "68a52099119046d3": {
-      "key": "68a52099119046d3",
-      "title": "Proposed Expansion of Existing Grinding and Screening Unit of Dolomite & Manganese Ore with addition of Manufacturing of 30,000 TPA by M/s.Jigsun Alloys Pvt. Ltd., Kh. No. 99, Ashti (Khurd), Tal. Saoner, Dist- Nagpur",
-      "date": "2026-11-04",
-      "status": "Public hearing 04-Nov-2026",
-      "region": "Maharashtra",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
-      "docs": [
-        {
-          "label": "Executive Summary/CRZ Draft Notification",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-10/Executive_Summary_English__Jigsun_Alloys.pdf"
-        },
-        {
-          "label": "Environmental Public Hearing Order",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2026-10/Jigsun_Alloys_Pvt_Ltd_Office_Order.pdf"
-        },
-        {
-          "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-10/Advertisement_Mar_and_Eng_Newspapers.pdf"
-        }
-      ],
-      "fields": {
-        "hearingDate": "04-Nov-2026",
-        "remarks": "Click Here",
-        "documents": "Executive Summary/CRZ Draft Notification, Environmental Public Hearing Order, Remarks/Advertisement"
       },
       "sourceId": "mpcb-hearings-upcoming",
       "projectIds": [],
@@ -694,126 +603,6 @@
         "hearingDate": "09-Oct-2026",
         "remarks": "Click Here",
         "documents": "Executive Summary/CRZ Draft Notification, Remarks/Advertisement"
-      },
-      "sourceId": "mpcb-hearings-upcoming",
-      "projectIds": [],
-      "discovered": false,
-      "track": "EC",
-      "stage": "Public hearing",
-      "outcome": null
-    },
-    "1086b8f3f8fc5542": {
-      "key": "1086b8f3f8fc5542",
-      "title": "Proposed M/s. K. K. Mines & Minerals, for Proposed project of Mudra Dolomite Mine Dolomite @530000 TPA (Average) Peak Production 900000 TPA, Mudra Dolomite Mine (Mine Lease Area 18.87 Hectares).",
-      "date": "2026-10-09",
-      "status": "Public hearing 09-Oct-2026",
-      "region": "Maharashtra",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
-      "docs": [
-        {
-          "label": "Executive Summary/CRZ Draft Notification",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-10/Executive_summary_18.87_English.pdf"
-        },
-        {
-          "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-10/Executive_summary_18.87_English.pdf"
-        }
-      ],
-      "fields": {
-        "hearingDate": "09-Oct-2026",
-        "remarks": "Click Here",
-        "documents": "Executive Summary/CRZ Draft Notification, Remarks/Advertisement"
-      },
-      "sourceId": "mpcb-hearings-upcoming",
-      "projectIds": [],
-      "discovered": false,
-      "track": "EC",
-      "stage": "Public hearing",
-      "outcome": null
-    },
-    "12ee9471cb9166bd": {
-      "key": "12ee9471cb9166bd",
-      "title": "Chilai-Mundra Dolomite Mine Dolomite @526000TPA (Average)Peak Production 980000 TPA) Project M/s K.K. Mines & Minerals Chilai-Mundra Dolomite Mine (Mine Lease Area 12.22 Hectares), Proposed by M/s K.K. Mines & Mineral Near Gajanan Mandir,13-14 Adarsh Gruhnirman Society Nagpur Road Chandrapur 442402.",
-      "date": "2026-10-09",
-      "status": "Public hearing 09-Oct-2026",
-      "region": "Maharashtra",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
-      "docs": [
-        {
-          "label": "Executive Summary/CRZ Draft Notification",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-06/Executive_Summary.pdf"
-        },
-        {
-          "label": "Environmental Public Hearing Order",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2026-09/Ms_K_K_Mines_%26_Minerals.pdf"
-        }
-      ],
-      "fields": {
-        "hearingDate": "09-Oct-2026",
-        "remarks": null,
-        "documents": "Executive Summary/CRZ Draft Notification, Environmental Public Hearing Order"
-      },
-      "sourceId": "mpcb-hearings-upcoming",
-      "projectIds": [],
-      "discovered": false,
-      "track": "EC",
-      "stage": "Public hearing",
-      "outcome": null
-    },
-    "eb8766d8a74f9e56": {
-      "key": "eb8766d8a74f9e56",
-      "title": "Swastik Minerals Dolomite Mine @7.90 Ha For Dolomite Production @ 500000 TPA (Mine Lease Area 7.90Hectares), proposed by Swastik Minerals Dolomite Mine @7.90Ha KHASRA NO.693/1/2,693/2,694/1,694/2,694/3 VILLAGE ADEGAON, TEH. ZARI ZAMNI DIST. YAVATMAL.",
-      "date": "2026-10-08",
-      "status": "Public hearing 08-Oct-2026",
-      "region": "Maharashtra",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
-      "docs": [
-        {
-          "label": "Executive Summary/CRZ Draft Notification",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-06/Executive_Summary_English%20%282%29.pdf"
-        },
-        {
-          "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-09/SMPL_7.90HA_The_Hitavada_English_Advertisement_03_09_2026_0.pdf"
-        }
-      ],
-      "fields": {
-        "hearingDate": "08-Oct-2026",
-        "remarks": "Click Here",
-        "documents": "Executive Summary/CRZ Draft Notification, Remarks/Advertisement"
-      },
-      "sourceId": "mpcb-hearings-upcoming",
-      "projectIds": [],
-      "discovered": false,
-      "track": "EC",
-      "stage": "Public hearing",
-      "outcome": null
-    },
-    "30eda873171636cb": {
-      "key": "30eda873171636cb",
-      "title": "Swastik Minerals Dolomite Mine @5.45Ha For Dolomite Production @ 300000 TPA (Mine Lease Area 5.45 Hectares),Proposed by Swastik Minerals Dolomite Mine @5.45Ha KHASRA NO.632/1,632/2,632/3 VILLAGE ADEGAON, TEH. ZARI ZAMNI,DIST. YAVATMAL. EIC is requested to upload the same on Board's web-site (Public hearing)",
-      "date": "2026-10-08",
-      "status": "Public hearing 08-Oct-2026",
-      "region": "Maharashtra",
-      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
-      "docs": [
-        {
-          "label": "Executive Summary/CRZ Draft Notification",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-06/Executive_Summary_English%20%283%29.pdf"
-        },
-        {
-          "label": "Environmental Public Hearing Order",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/hearing_order/2026-09/Ms_Swastik_Minerals_Pvt_Ltd_%281%29.pdf"
-        },
-        {
-          "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-09/SMPL5.45HA_TOI_English_Advertisement_03_09_2026.pdf"
-        }
-      ],
-      "fields": {
-        "hearingDate": "08-Oct-2026",
-        "remarks": "Click Here",
-        "documents": "Executive Summary/CRZ Draft Notification, Environmental Public Hearing Order, Remarks/Advertisement"
       },
       "sourceId": "mpcb-hearings-upcoming",
       "projectIds": [],
