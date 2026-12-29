@@ -1,24 +1,5 @@
 [
   {
-    "id": "d3033c605753276a",
-    "at": "2026-12-09T00:24:30.383Z",
-    "sourceId": "parivesh-committees",
-    "sourceName": "PARIVESH – EAC / SEAC / FAC agendas & minutes",
-    "kind": "new",
-    "recordKey": "MoMCatB-Mom-46023",
-    "title": "SEAC (State) Minutes: 258th Meeting of SEIAA (DAY-3)(PART-A)",
-    "url": "http://environmentclearance.nic.in/writereaddata/FormB/agenda/1004202394451826258thseiaaagenda.pdf",
-    "proposalNo": null,
-    "status": "Minutes published",
-    "track": "EC",
-    "stage": "Appraisal (EAC/SEAC)",
-    "projectIds": [],
-    "projectNames": [],
-    "discovered": false,
-    "changes": [],
-    "initial": false
-  },
-  {
     "id": "3976e4c2f8e3384f",
     "at": "2026-12-09T00:24:30.383Z",
     "sourceId": "parivesh-committees",
@@ -97323,6 +97304,25 @@
         "to": "2 docs"
       }
     ],
+    "initial": false
+  },
+  {
+    "id": "b0e4aa4e9d635526",
+    "at": "2026-12-29T08:18:02.704Z",
+    "sourceId": "mpcb-hearings-conducted",
+    "sourceName": "MPCB – Conducted public hearings",
+    "kind": "new",
+    "recordKey": "d49f4e62eebb957e",
+    "title": "Talati and Panthaky Associated Pvt. Ltd, C.S. No. 1 A/698, Malabar Hill Division, Bhulabhai Desai Marg, Mumbai",
+    "url": "https://www.mpcb.gov.in/en/public-hearing-conducted",
+    "proposalNo": null,
+    "status": "Public hearing 29-Aug-2012",
+    "track": "EC",
+    "stage": "Public hearing",
+    "projectIds": [],
+    "projectNames": [],
+    "discovered": false,
+    "changes": [],
     "initial": false
   }
 ]

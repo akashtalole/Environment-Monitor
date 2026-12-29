@@ -1,10 +1,10 @@
 {
   "sources": {
     "parivesh-committees": {
-      "lastRun": "2026-12-28T08:02:16.966Z",
+      "lastRun": "2026-12-29T08:17:57.548Z",
       "status": "ERROR",
       "error": "EAC (Central) Agenda: fetch failed (https://parivesh.nic.in/parivesh_api/proponentApplicant/getParivesh1AgendaMom?committee=CatA&workgroup=EC&type=Agenda&authority=Center)",
-      "durationMs": 5214,
+      "durationMs": 5156,
       "lastOk": "2026-12-11T06:53:32.178Z",
       "note": null,
       "recordCount": 31684,
@@ -41,30 +41,30 @@
       "durationMs": 31720
     },
     "mpcb-hearings-conducted": {
-      "lastRun": "2026-12-28T08:03:01.593Z",
+      "lastRun": "2026-12-29T08:18:02.704Z",
       "status": "OK",
-      "lastOk": "2026-12-28T08:03:01.593Z",
+      "lastOk": "2026-12-29T08:18:02.704Z",
       "error": null,
       "note": null,
-      "recordCount": 44,
+      "recordCount": 45,
       "relevantCount": 0,
-      "durationMs": 5948
+      "durationMs": 8864
     },
     "mpcb-cac": {
-      "lastRun": "2026-12-28T08:03:07.541Z",
+      "lastRun": "2026-12-29T08:18:11.568Z",
       "status": "OK",
-      "lastOk": "2026-12-28T08:03:07.541Z",
+      "lastOk": "2026-12-29T08:18:11.568Z",
       "error": null,
       "note": null,
       "recordCount": 20,
       "relevantCount": 0,
-      "durationMs": 2904
+      "durationMs": 2037
     },
     "cpc-parivesh": {
-      "lastRun": "2026-12-28T08:03:10.445Z",
+      "lastRun": "2026-12-29T08:18:13.605Z",
       "status": "ERROR",
       "error": "fetch failed (https://cpc.parivesh.nic.in/) – server sent an incomplete certificate chain; add its intermediate CA via the source \"caFile\" option (see README)",
-      "durationMs": 7711
+      "durationMs": 7614
     },
     "ec-minutes": {
       "lastRun": "2026-12-25T07:39:11.818Z",
@@ -83,10 +83,10 @@
       "relevantCount": 0
     },
     "cpcb-whats-new": {
-      "lastRun": "2026-12-28T08:03:18.156Z",
+      "lastRun": "2026-12-29T08:18:21.219Z",
       "status": "ERROR",
       "error": "fetch failed (https://cpcb.nic.in/) – server sent an incomplete certificate chain; add its intermediate CA via the source \"caFile\" option (see README)",
-      "durationMs": 6917
+      "durationMs": 6666
     }
   }
 }
