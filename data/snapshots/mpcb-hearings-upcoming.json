@@ -1,7 +1,36 @@
 {
   "sourceId": "mpcb-hearings-upcoming",
-  "fetchedAt": "2026-12-30T07:52:54.664Z",
+  "fetchedAt": "2026-12-30T20:13:18.935Z",
   "records": {
+    "a28ce92a9b579b06": {
+      "key": "a28ce92a9b579b06",
+      "title": "Proposed Expansion M/s Chetas Agroproducts Private Limited. 120 KLPD Grain-Based Distillery with 3.4 MW Co-gen unit at Plot No. 836/2, 837, Village: Vardi, Taluka: Chopda, District: Jalgaon, State: Maharashtra",
+      "date": "2027-01-28",
+      "status": "Public hearing 28-Jan-2027",
+      "region": "Maharashtra",
+      "url": "https://www.mpcb.gov.in/en/public-hearing-upcoming",
+      "docs": [
+        {
+          "label": "Executive Summary/CRZ Draft Notification",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2026-12/ENGLISH_EXECUTIVE_SUMMARY_%28CAPL%29.pdf"
+        },
+        {
+          "label": "Remarks/Advertisement",
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-12/%25E0%25A4%2587%25E0%25A4%2582%25E0%25A4%2597%25E0%25A5%258D%25E0%25A4%25B0%25E0%25A4%259C%25E0%25A5%2580_%25E0%25A4%25B5%25E0%25A5%2583%25E0%25A4%25A4%25E0%25A5%258D%25E0%25A4%25A4%25E0%25A4%25AA%25E0%25A4%25A4%25E0%25A5%258D%25E0%25A4%25B0_%25E0%25A4%259C%25E0%25A4%25BE%25E0%25A4%25B9%25E0%25A4%25BF%25E0%25A4%25B0%25E0%25A4%25BE%25E0%25A4%25A4.pdf"
+        }
+      ],
+      "fields": {
+        "hearingDate": "28-Jan-2027",
+        "remarks": "Click Here",
+        "documents": "Executive Summary/CRZ Draft Notification, Remarks/Advertisement"
+      },
+      "sourceId": "mpcb-hearings-upcoming",
+      "projectIds": [],
+      "discovered": false,
+      "track": "EC",
+      "stage": "Public hearing",
+      "outcome": null
+    },
     "8f2a5bf3ef2e6486": {
       "key": "8f2a5bf3ef2e6486",
       "title": "Proposed Construction of Greenfield Road of Navegaon More - Konsari (Steel Plant) to Hedri (Surjagarh Mines) vide GR no. RTF-2023/Cr.467/KA-8 dated 07.02.2024, for 84.638 km and revised Final Alignment vide GR no. RTF-2023/Cr.467/KA-8 dated 17.03.2026 for 85.75 km, Proposed by Maharashtra State Road Development Corporation Limited.",
@@ -190,7 +219,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2026-12/Advertisement_English_OFB_Tech_Ltd.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-12/Advertisement_English_OFB_Tech_Ltd.pdf"
         }
       ],
       "fields": {
@@ -223,7 +252,7 @@
         },
         {
           "label": "Remarks/Advertisement",
-          "url": "https://www.mpcb.gov.in/index.php/sites/default/files/public_hearing/remark/2026-12/Missing_Link_SH_The_Indian_Express.pdf"
+          "url": "https://www.mpcb.gov.in/sites/default/files/public_hearing/remark/2026-12/Missing_Link_SH_The_Indian_Express.pdf"
         }
       ],
       "fields": {
