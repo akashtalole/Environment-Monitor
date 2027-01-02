@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T20:51:56.533Z",
+  "generatedAt": "2027-01-02T07:43:09.815Z",
   "tracks": {
     "EC": [
       "ToR applied",
@@ -416,10 +416,10 @@
       "connector": "parivesh-track",
       "refreshHours": 12,
       "health": "ERROR",
-      "lastRun": "2027-01-01T20:51:17.755Z",
+      "lastRun": "2027-01-02T07:42:08.565Z",
       "status": "ERROR",
       "error": "FP/MH/HYD/IRRIG/556376/2025: page.goto: net::ERR_CONNECTION_REFUSED at https://parivesh.nic.in/newupgrade/#/trackYourProposal\nCall log:\n  - navigating to \"https://parivesh.nic.in/newupgrade/#/trackYourProposal\", waiting until \"networkidle\"\n",
-      "durationMs": 1566,
+      "durationMs": 1494,
       "lastOk": "2026-12-11T06:35:00.522Z",
       "note": null,
       "recordCount": 0,
@@ -432,10 +432,10 @@
       "connector": "parivesh-committees",
       "refreshHours": 24,
       "health": "ERROR",
-      "lastRun": "2027-01-01T08:11:30.334Z",
+      "lastRun": "2027-01-02T07:42:10.059Z",
       "status": "ERROR",
       "error": "EAC (Central) Agenda: fetch failed (https://parivesh.nic.in/parivesh_api/proponentApplicant/getParivesh1AgendaMom?committee=CatA&workgroup=EC&type=Agenda&authority=Center)",
-      "durationMs": 5098,
+      "durationMs": 4719,
       "lastOk": "2026-12-11T06:53:32.178Z",
       "note": null,
       "recordCount": 31684,
@@ -492,14 +492,14 @@
       "connector": "mpcb",
       "refreshHours": 12,
       "health": "OK",
-      "lastRun": "2027-01-01T20:51:19.321Z",
+      "lastRun": "2027-01-02T07:42:14.778Z",
       "status": "OK",
-      "lastOk": "2027-01-01T20:51:19.321Z",
+      "lastOk": "2027-01-02T07:42:14.778Z",
       "error": null,
       "note": null,
       "recordCount": 327,
       "relevantCount": 4,
-      "durationMs": 36323
+      "durationMs": 33984
     },
     {
       "id": "mpcb-hearings-conducted",
@@ -508,14 +508,14 @@
       "connector": "mpcb",
       "refreshHours": 24,
       "health": "OK",
-      "lastRun": "2027-01-01T08:12:11.521Z",
+      "lastRun": "2027-01-02T07:42:48.762Z",
       "status": "OK",
-      "lastOk": "2027-01-01T08:12:11.521Z",
+      "lastOk": "2027-01-02T07:42:48.762Z",
       "error": null,
       "note": null,
-      "recordCount": 45,
+      "recordCount": 44,
       "relevantCount": 0,
-      "durationMs": 5795
+      "durationMs": 5022
     },
     {
       "id": "mpcb-cac",
@@ -524,14 +524,14 @@
       "connector": "mpcb",
       "refreshHours": 24,
       "health": "OK",
-      "lastRun": "2027-01-01T08:12:17.316Z",
+      "lastRun": "2027-01-02T07:42:53.784Z",
       "status": "OK",
-      "lastOk": "2027-01-01T08:12:17.316Z",
+      "lastOk": "2027-01-02T07:42:53.784Z",
       "error": null,
       "note": null,
       "recordCount": 20,
       "relevantCount": 0,
-      "durationMs": 1611
+      "durationMs": 1247
     },
     {
       "id": "cpc-parivesh",
@@ -540,10 +540,10 @@
       "connector": "page-watch",
       "refreshHours": 24,
       "health": "ERROR",
-      "lastRun": "2027-01-01T08:12:18.927Z",
+      "lastRun": "2027-01-02T07:42:55.031Z",
       "status": "ERROR",
       "error": "fetch failed (https://cpc.parivesh.nic.in/) – server sent an incomplete certificate chain; add its intermediate CA via the source \"caFile\" option (see README)",
-      "durationMs": 7448
+      "durationMs": 7140
     },
     {
       "id": "cpcb-whats-new",
@@ -552,10 +552,10 @@
       "connector": "page-watch",
       "refreshHours": 24,
       "health": "ERROR",
-      "lastRun": "2027-01-01T08:12:26.375Z",
+      "lastRun": "2027-01-02T07:43:02.171Z",
       "status": "ERROR",
       "error": "fetch failed (https://cpcb.nic.in/) – server sent an incomplete certificate chain; add its intermediate CA via the source \"caFile\" option (see README)",
-      "durationMs": 6643
+      "durationMs": 6621
     }
   ],
   "events": [
